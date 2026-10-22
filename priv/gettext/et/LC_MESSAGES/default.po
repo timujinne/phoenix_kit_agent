@@ -11,17 +11,17 @@ msgstr ""
 "Language: et\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/phoenix_kit_agent/limits.ex:383
+#: lib/phoenix_kit_agent/limits.ex:396
 #, elixir-autogen, elixir-format
 msgid "%{email} has reached the daily AI assistant spending limit ($%{limit})."
 msgstr "%{email} on jõudnud AI-assistendi päevase kululimiidini ($%{limit})."
 
-#: lib/phoenix_kit_agent/limits.ex:392
+#: lib/phoenix_kit_agent/limits.ex:405
 #, elixir-autogen, elixir-format
 msgid "%{email} has reached the monthly AI assistant spending limit ($%{limit})."
 msgstr "%{email} on jõudnud AI-assistendi kuist kululimiidini ($%{limit})."
 
-#: lib/phoenix_kit_agent/limits.ex:374
+#: lib/phoenix_kit_agent/limits.ex:387
 #, elixir-autogen, elixir-format
 msgid "%{email} has used all %{limit} AI assistant turns for today."
 msgstr "%{email} on täna kasutanud ära kõik %{limit} AI-assistendi vestlusringi."
@@ -38,7 +38,7 @@ msgstr[1] "%{count} leitud"
 msgid "A file is not ready or not in this chat. Remove it and try again."
 msgstr "Fail ei ole valmis või ei kuulu sellesse vestlusse. Eemalda see ja proovi uuesti."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:251
+#: lib/phoenix_kit_agent/web/settings_live.ex:288
 #, elixir-autogen, elixir-format
 msgid "A model could not be saved: it is no longer available. Choose again."
 msgstr "Mudelit ei saanud salvestada: see pole enam saadaval. Vali uuesti."
@@ -48,17 +48,17 @@ msgstr "Mudelit ei saanud salvestada: see pole enam saadaval. Vali uuesti."
 msgid "A title cannot be empty or longer than 200 characters."
 msgstr "Pealkiri ei tohi olla tühi ega pikem kui 200 tähemärki."
 
-#: lib/phoenix_kit_agent/limits.ex:312
+#: lib/phoenix_kit_agent/limits.ex:325
 #, elixir-autogen, elixir-format
 msgid "A user"
 msgstr "Kasutaja"
 
-#: lib/phoenix_kit_agent.ex:105
-#: lib/phoenix_kit_agent.ex:127
-#: lib/phoenix_kit_agent.ex:197
-#: lib/phoenix_kit_agent/web/settings_live.ex:68
+#: lib/phoenix_kit_agent.ex:104
+#: lib/phoenix_kit_agent.ex:126
+#: lib/phoenix_kit_agent.ex:194
+#: lib/phoenix_kit_agent/web/settings_live.ex:72
 #: lib/phoenix_kit_agent/web/spending_live.ex:35
-#: lib/phoenix_kit_agent/web/users_live.ex:84
+#: lib/phoenix_kit_agent/web/users_live.ex:96
 #, elixir-autogen, elixir-format
 msgid "AI Agent"
 msgstr "AI-agent"
@@ -71,32 +71,32 @@ msgstr "AI-agent"
 msgid "AI assistant"
 msgstr "AI-assistent"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:357
+#: lib/phoenix_kit_agent/web/settings_live.ex:394
 #, elixir-autogen, elixir-format
 msgid "AI assistant defaults saved."
 msgstr "AI-assistendi vaikeväärtused on salvestatud."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:246
+#: lib/phoenix_kit_agent/web/settings_live.ex:283
 #, elixir-autogen, elixir-format
 msgid "AI assistant models saved."
 msgstr "AI-assistendi mudelid on salvestatud."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:382
+#: lib/phoenix_kit_agent/web/settings_live.ex:419
 #, elixir-autogen, elixir-format
 msgid "AI request journal setting saved."
 msgstr "AI päringute logi säte on salvestatud."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:601
+#: lib/phoenix_kit_agent/web/users_live.ex:686
 #, elixir-autogen, elixir-format
 msgid "Active"
 msgstr "Aktiivne"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:477
+#: lib/phoenix_kit_agent/web/users_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Allowed"
 msgstr "Lubatud"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:459
+#: lib/phoenix_kit_agent/web/settings_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "Apply to every user without limits of their own. Money is counted from the AI request journal, in US dollars, for endpoints that report a cost."
 msgstr "Kehtib igale kasutajale, kellel pole omi limiite. Raha arvestatakse AI päringute logist USA dollarites nende lõpp-punktide puhul, mis teatavad hinna."
@@ -112,7 +112,7 @@ msgstr "Arhiveeri"
 msgid "Ask about anything you can see in the system."
 msgstr "Küsi mis tahes asja kohta, mida süsteemis näed."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:475
+#: lib/phoenix_kit_agent/web/users_live.ex:560
 #, elixir-autogen, elixir-format
 msgid "Assistant"
 msgstr "Assistent"
@@ -123,8 +123,8 @@ msgstr "Assistent"
 msgid "Attach a file"
 msgstr "Lisa fail"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:487
-#: lib/phoenix_kit_agent/web/users_live.ex:549
+#: lib/phoenix_kit_agent/web/settings_live.ex:524
+#: lib/phoenix_kit_agent/web/users_live.ex:634
 #, elixir-autogen, elixir-format
 msgid "Attachments per message"
 msgstr "Manuseid sõnumi kohta"
@@ -141,17 +141,17 @@ msgstr "Kutsun tööriista…"
 
 #: lib/phoenix_kit_agent/web/dock/panel.ex:264
 #: lib/phoenix_kit_agent/web/dock/panel.ex:351
-#: lib/phoenix_kit_agent/web/users_live.ex:565
+#: lib/phoenix_kit_agent/web/users_live.ex:650
 #, elixir-autogen, elixir-format
 msgid "Cancel"
 msgstr "Tühista"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:443
+#: lib/phoenix_kit_agent/web/settings_live.ex:480
 #, elixir-autogen, elixir-format
 msgid "Checking what the models take…"
 msgstr "Kontrollin, mida mudelid toetavad…"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:490
+#: lib/phoenix_kit_agent/web/users_live.ex:575
 #, elixir-autogen, elixir-format
 msgid "Checking which models take tools…"
 msgstr "Kontrollin, millised mudelid toetavad tööriistu…"
@@ -163,7 +163,7 @@ msgstr "Kontrollin, millised mudelid toetavad tööriistu…"
 msgid "Close"
 msgstr "Sulge"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:654
+#: lib/phoenix_kit_agent/web/users_live.ex:760
 #, elixir-autogen, elixir-format
 msgid "Configure"
 msgstr "Seadista"
@@ -173,17 +173,17 @@ msgstr "Seadista"
 msgid "Confirm your email address to use the assistant."
 msgstr "Assistendi kasutamiseks kinnita oma e-posti aadress."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:457
+#: lib/phoenix_kit_agent/web/settings_live.ex:494
 #, elixir-autogen, elixir-format
 msgid "Default limits per user"
 msgstr "Vaikelimiidid kasutaja kohta"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:428
+#: lib/phoenix_kit_agent/web/settings_live.ex:465
 #, elixir-autogen, elixir-format
 msgid "Default model"
 msgstr "Vaikemudel"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:69
+#: lib/phoenix_kit_agent/web/settings_live.ex:73
 #, elixir-autogen, elixir-format
 msgid "Defaults of the AI assistant"
 msgstr "AI-assistendi vaikeväärtused"
@@ -193,17 +193,17 @@ msgstr "AI-assistendi vaikeväärtused"
 msgid "Earlier messages"
 msgstr "Varasemad sõnumid"
 
-#: lib/phoenix_kit_agent.ex:114
+#: lib/phoenix_kit_agent.ex:113
 #, elixir-autogen, elixir-format
 msgid "Edit the module defaults and other users' assistant settings, and see everyone's spending"
 msgstr "Muuda mooduli vaikeväärtusi ja teiste kasutajate assistendi sätteid ning vaata kõigi kulusid"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:530
+#: lib/phoenix_kit_agent/web/settings_live.ex:567
 #, elixir-autogen, elixir-format
 msgid "Goes first into every request of every user, before the site's own part, the prompt an administrator sets for a user and the user's own instructions."
 msgstr "Läheb iga kasutaja iga päringu algusesse, enne saidi enda osa, administraatori kasutajale seatud promptit ja kasutaja enda juhiseid."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:508
+#: lib/phoenix_kit_agent/web/settings_live.ex:545
 #, elixir-autogen, elixir-format
 msgid "History sent to the model, characters"
 msgstr "Mudelile saadetav ajalugu, tähemärki"
@@ -218,18 +218,18 @@ msgstr "Kuidas assistent peaks sulle vastama. Esmalt järgitakse saidi enda reeg
 msgid "It could not be read."
 msgstr "Seda ei saanud lugeda."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:482
-#: lib/phoenix_kit_agent/web/users_live.ex:540
+#: lib/phoenix_kit_agent/web/settings_live.ex:519
+#: lib/phoenix_kit_agent/web/users_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "Largest attachment"
 msgstr "Suurim manus"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:582
+#: lib/phoenix_kit_agent/web/users_live.ex:667
 #, elixir-autogen, elixir-format
 msgid "Limits"
 msgstr "Limiidid"
 
-#: lib/phoenix_kit_agent.ex:112
+#: lib/phoenix_kit_agent.ex:111
 #, elixir-autogen, elixir-format
 msgid "Manage the AI assistant"
 msgstr "Halda AI-assistenti"
@@ -239,23 +239,23 @@ msgstr "Halda AI-assistenti"
 msgid "Message"
 msgstr "Sõnum"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:484
-#: lib/phoenix_kit_agent/web/users_live.ex:581
+#: lib/phoenix_kit_agent/web/users_live.ex:569
+#: lib/phoenix_kit_agent/web/users_live.ex:666
 #, elixir-autogen, elixir-format
 msgid "Model"
 msgstr "Mudel"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:418
+#: lib/phoenix_kit_agent/web/settings_live.ex:455
 #, elixir-autogen, elixir-format
 msgid "Models"
 msgstr "Mudelid"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:445
+#: lib/phoenix_kit_agent/web/users_live.ex:530
 #, elixir-autogen, elixir-format
 msgid "Module default (%{name})"
 msgstr "Mooduli vaikeväärtus (%{name})"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:446
+#: lib/phoenix_kit_agent/web/users_live.ex:531
 #, elixir-autogen, elixir-format
 msgid "Module default (none set)"
 msgstr "Mooduli vaikeväärtus (pole määratud)"
@@ -271,7 +271,7 @@ msgstr "Veel"
 msgid "New chat"
 msgstr "Uus vestlus"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:643
+#: lib/phoenix_kit_agent/web/users_live.ex:738
 #, elixir-autogen, elixir-format
 msgid "No"
 msgstr "Ei"
@@ -301,7 +301,7 @@ msgstr "Selle lugemiseks pole seadistatud pilte nägevat mudelit."
 msgid "No result."
 msgstr "Tulemust pole."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:561
+#: lib/phoenix_kit_agent/web/settings_live.ex:598
 #, elixir-autogen, elixir-format
 msgid "Nobody is chosen: every Owner is told."
 msgstr "Kedagi pole valitud: teavitatakse kõiki omanikke."
@@ -311,8 +311,8 @@ msgstr "Kedagi pole valitud: teavitatakse kõiki omanikke."
 msgid "Nobody used the assistant this month."
 msgstr "Keegi ei kasutanud assistenti sel kuul."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:272
-#: lib/phoenix_kit_agent/web/settings_live.ex:282
+#: lib/phoenix_kit_agent/web/settings_live.ex:309
+#: lib/phoenix_kit_agent/web/settings_live.ex:319
 #, elixir-autogen, elixir-format
 msgid "None"
 msgstr "Puudub"
@@ -327,56 +327,56 @@ msgstr "Pole lubatud: tööriista ei käivitatud."
 msgid "Nothing is running in this chat."
 msgstr "Selles vestluses ei tööta praegu midagi."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:340
+#: lib/phoenix_kit_agent/web/settings_live.ex:377
 #, elixir-autogen, elixir-format
 msgid "Nothing was saved. Choose again."
 msgstr "Midagi ei salvestatud. Vali uuesti."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:222
-#: lib/phoenix_kit_agent/web/settings_live.ex:311
-#: lib/phoenix_kit_agent/web/settings_live.ex:363
-#: lib/phoenix_kit_agent/web/users_live.ex:330
+#: lib/phoenix_kit_agent/web/settings_live.ex:226
+#: lib/phoenix_kit_agent/web/settings_live.ex:348
+#: lib/phoenix_kit_agent/web/settings_live.ex:400
+#: lib/phoenix_kit_agent/web/users_live.ex:383
 #, elixir-autogen, elixir-format
 msgid "Nothing was saved: check the highlighted fields."
 msgstr "Midagi ei salvestatud: kontrolli esiletõstetud välju."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:345
+#: lib/phoenix_kit_agent/web/settings_live.ex:382
 #, elixir-autogen, elixir-format
 msgid "Nothing was saved: someone chosen is not on the list."
 msgstr "Midagi ei salvestatud: keegi valituist pole nimekirjas."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:585
+#: lib/phoenix_kit_agent/web/users_live.ex:670
 #, elixir-autogen, elixir-format
 msgid "Notify"
 msgstr "Teavita"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:617
+#: lib/phoenix_kit_agent/web/settings_live.ex:654
 #, elixir-autogen, elixir-format
 msgid "Off"
 msgstr "Väljas"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:617
+#: lib/phoenix_kit_agent/web/settings_live.ex:654
 #, elixir-autogen, elixir-format
 msgid "On"
 msgstr "Sees"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:512
+#: lib/phoenix_kit_agent/web/settings_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "One tool result, characters"
 msgstr "Ühe tööriista tulemus, tähemärki"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:495
+#: lib/phoenix_kit_agent/web/settings_live.ex:532
 #, elixir-autogen, elixir-format
 msgid "One turn"
 msgstr "Üks vestlusring"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:337
+#: lib/phoenix_kit_agent/web/users_live.ex:390
 #, elixir-autogen, elixir-format
 msgid "Only an Owner can change an Owner's assistant."
 msgstr "Omaniku assistenti saab muuta ainult omanik."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:104
-#: lib/phoenix_kit_agent/web/settings_live.ex:619
+#: lib/phoenix_kit_agent/web/settings_live.ex:108
+#: lib/phoenix_kit_agent/web/settings_live.ex:656
 #, elixir-autogen, elixir-format
 msgid "Only an Owner can change this setting."
 msgstr "Seda sätet saab muuta ainult omanik."
@@ -392,7 +392,7 @@ msgstr "Isiklikud juhised"
 msgid "Pictures cannot be read: no model that sees images is set up."
 msgstr "Pilte ei saa lugeda: pilte nägevat mudelit pole seadistatud."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:498
+#: lib/phoenix_kit_agent/web/users_live.ex:583
 #, elixir-autogen, elixir-format
 msgid "Prompt for this user"
 msgstr "Selle kasutaja prompt"
@@ -414,19 +414,19 @@ msgstr "Eemalda fail"
 msgid "Rename"
 msgstr "Nimeta ümber"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:590
+#: lib/phoenix_kit_agent/web/settings_live.ex:627
 #, elixir-autogen, elixir-format
 msgid "Request content in the AI journal"
 msgstr "Päringu sisu AI logis"
 
 #: lib/phoenix_kit_agent/web/dock/panel.ex:149
 #: lib/phoenix_kit_agent/web/dock/panel.ex:262
-#: lib/phoenix_kit_agent/web/settings_live.ex:447
-#: lib/phoenix_kit_agent/web/settings_live.ex:520
-#: lib/phoenix_kit_agent/web/settings_live.ex:544
+#: lib/phoenix_kit_agent/web/settings_live.ex:484
+#: lib/phoenix_kit_agent/web/settings_live.ex:557
 #: lib/phoenix_kit_agent/web/settings_live.ex:581
-#: lib/phoenix_kit_agent/web/settings_live.ex:612
-#: lib/phoenix_kit_agent/web/users_live.ex:568
+#: lib/phoenix_kit_agent/web/settings_live.ex:618
+#: lib/phoenix_kit_agent/web/settings_live.ex:649
+#: lib/phoenix_kit_agent/web/users_live.ex:653
 #, elixir-autogen, elixir-format
 msgid "Save"
 msgstr "Salvesta"
@@ -436,22 +436,22 @@ msgstr "Salvesta"
 msgid "Send"
 msgstr "Saada"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:70
+#: lib/phoenix_kit_agent/web/settings_live.ex:74
 #, elixir-autogen, elixir-format
 msgid "Settings"
 msgstr "Seaded"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:468
+#: lib/phoenix_kit_agent/web/users_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Settings of %{user}"
 msgstr "Kasutaja %{user} seaded"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:301
+#: lib/phoenix_kit_agent/web/users_live.ex:354
 #, elixir-autogen, elixir-format
 msgid "Settings saved."
 msgstr "Seaded on salvestatud."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:315
+#: lib/phoenix_kit_agent/web/users_live.ex:368
 #, elixir-autogen, elixir-format
 msgid "Someone else changed these settings after the form was opened. Nothing was saved: open the form again."
 msgstr "Keegi teine muutis neid sätteid pärast vormi avamist. Midagi ei salvestatud: ava vorm uuesti."
@@ -461,20 +461,20 @@ msgstr "Keegi teine muutis neid sätteid pärast vormi avamist. Midagi ei salves
 msgid "Something went wrong. Try again in a moment."
 msgstr "Midagi läks valesti. Proovi hetke pärast uuesti."
 
-#: lib/phoenix_kit_agent.ex:157
+#: lib/phoenix_kit_agent.ex:156
 #: lib/phoenix_kit_agent/web/spending_live.ex:33
 #, elixir-autogen, elixir-format
 msgid "Spending"
 msgstr "Kulud"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:471
-#: lib/phoenix_kit_agent/web/users_live.ex:514
+#: lib/phoenix_kit_agent/web/settings_live.ex:508
+#: lib/phoenix_kit_agent/web/users_live.ex:599
 #, elixir-autogen, elixir-format
 msgid "Spending per day"
 msgstr "Kulu päevas"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:476
-#: lib/phoenix_kit_agent/web/users_live.ex:523
+#: lib/phoenix_kit_agent/web/settings_live.ex:513
+#: lib/phoenix_kit_agent/web/users_live.ex:608
 #, elixir-autogen, elixir-format
 msgid "Spending per month"
 msgstr "Kulu kuus"
@@ -489,13 +489,13 @@ msgstr "Peata"
 msgid "Stopping…"
 msgstr "Peatan…"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:477
-#: lib/phoenix_kit_agent/web/users_live.ex:601
+#: lib/phoenix_kit_agent/web/users_live.ex:562
+#: lib/phoenix_kit_agent/web/users_live.ex:686
 #, elixir-autogen, elixir-format
 msgid "Switched off"
 msgstr "Välja lülitatud"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:560
+#: lib/phoenix_kit_agent/web/users_live.ex:645
 #, elixir-autogen, elixir-format
 msgid "Tell the watchers when this user reaches a limit"
 msgstr "Teavita jälgijaid, kui see kasutaja jõuab limiidini"
@@ -510,7 +510,7 @@ msgstr "AI eelarve on otsas, seega seda ei loetud."
 msgid "The AI budget is used up."
 msgstr "AI eelarve on otsas."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:420
+#: lib/phoenix_kit_agent/web/settings_live.ex:457
 #, elixir-autogen, elixir-format
 msgid "The AI endpoints of the AI module. A user without a model of their own uses the default one; without it the assistant does not answer. The vision model describes pictures for a model that does not take them."
 msgstr "AI mooduli AI lõpp-punktid. Kasutaja, kellel pole oma mudelit, kasutab vaikemudelit; ilma selleta assistent ei vasta. Pildimudel kirjeldab pilte mudelile, mis neid ei toeta."
@@ -566,22 +566,22 @@ msgstr "Assistent vastab selles vestluses veel. Oota või vajuta nuppu Peata."
 msgid "The assistant used all its tool rounds for this turn."
 msgstr "Assistent kasutas selle vestlusringi jaoks ära kõik tööriistaringid."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:528
+#: lib/phoenix_kit_agent/web/settings_live.ex:565
 #, elixir-autogen, elixir-format
 msgid "The assistant's prompt"
 msgstr "Assistendi prompt"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:304
+#: lib/phoenix_kit_agent/web/settings_live.ex:341
 #, elixir-autogen, elixir-format
 msgid "The assistant's prompt saved."
 msgstr "Assistendi prompt on salvestatud."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:464
+#: lib/phoenix_kit_agent/web/settings_live.ex:501
 #, elixir-autogen, elixir-format
 msgid "The default model does not report what a call costs: money is not counted, only the turn limit applies."
 msgstr "Vaikemudel ei teata, kui palju üks AI-päring maksab: raha ei arvestata, kehtib ainult vestlusringide limiit."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:369
+#: lib/phoenix_kit_agent/web/settings_live.ex:406
 #, elixir-autogen, elixir-format
 msgid "The defaults could not be saved. Nothing was changed."
 msgstr "Vaikeväärtusi ei saanud salvestada. Midagi ei muudetud."
@@ -657,7 +657,7 @@ msgstr "Tulemus lõigati mahu järgi."
 msgid "The server was too busy to read it. Add it again."
 msgstr "Server oli liiga hõivatud, et seda lugeda. Lisa see uuesti."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:388
+#: lib/phoenix_kit_agent/web/settings_live.ex:425
 #, elixir-autogen, elixir-format
 msgid "The setting could not be saved. Nothing was changed."
 msgstr "Sätet ei saanud salvestada. Midagi ei muudetud."
@@ -707,22 +707,22 @@ msgstr "Seda liiki faili ei saa sellel serveril lugeda."
 msgid "This kind of file is not supported. Send a picture, a PDF, an xlsx or csv sheet, or a txt or md text."
 msgstr "Seda liiki faili ei toetata. Saada pilt, PDF, xlsx- või csv-tabel või txt- või md-tekst."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:505
+#: lib/phoenix_kit_agent/web/users_live.ex:590
 #, elixir-autogen, elixir-format
 msgid "This model does not report what a call costs: money is not counted, only the turn limit applies."
 msgstr "See mudel ei teata, kui palju üks AI-päring maksab: raha ei arvestata, kehtib ainult vestlusringide limiit."
 
 #: lib/phoenix_kit_agent/web/spending_live.ex:97
 #: lib/phoenix_kit_agent/web/spending_live.ex:113
-#: lib/phoenix_kit_agent/web/users_live.ex:584
+#: lib/phoenix_kit_agent/web/users_live.ex:669
 #, elixir-autogen, elixir-format
 msgid "This month"
 msgstr "Sel kuul"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:106
-#: lib/phoenix_kit_agent/web/users_live.ex:192
-#: lib/phoenix_kit_agent/web/users_live.ex:283
-#: lib/phoenix_kit_agent/web/users_live.ex:323
+#: lib/phoenix_kit_agent/web/users_live.ex:118
+#: lib/phoenix_kit_agent/web/users_live.ex:245
+#: lib/phoenix_kit_agent/web/users_live.ex:336
+#: lib/phoenix_kit_agent/web/users_live.ex:376
 #, elixir-autogen, elixir-format
 msgid "This user does not use the assistant."
 msgstr "See kasutaja ei kasuta assistenti."
@@ -734,7 +734,7 @@ msgstr "Pealkiri"
 
 #: lib/phoenix_kit_agent/web/spending_live.ex:87
 #: lib/phoenix_kit_agent/web/spending_live.ex:112
-#: lib/phoenix_kit_agent/web/users_live.ex:583
+#: lib/phoenix_kit_agent/web/users_live.ex:668
 #, elixir-autogen, elixir-format
 msgid "Today"
 msgstr "Täna"
@@ -760,18 +760,18 @@ msgstr "Ühe sõnumi jaoks on liiga palju faile. Eemalda mõned."
 msgid "Too many requests at once; try again in a minute."
 msgstr "Liiga palju päringuid korraga; proovi minuti pärast uuesti."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:499
+#: lib/phoenix_kit_agent/web/settings_live.ex:536
 #, elixir-autogen, elixir-format
 msgid "Tool rounds per turn"
 msgstr "Tööriistaringe vestlusringi kohta"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:503
+#: lib/phoenix_kit_agent/web/settings_live.ex:540
 #, elixir-autogen, elixir-format
 msgid "Turn deadline"
 msgstr "Vestlusringi tähtaeg"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:479
-#: lib/phoenix_kit_agent/web/users_live.ex:532
+#: lib/phoenix_kit_agent/web/settings_live.ex:516
+#: lib/phoenix_kit_agent/web/users_live.ex:617
 #, elixir-autogen, elixir-format
 msgid "Turns per day"
 msgstr "Vestlusringe päevas"
@@ -781,24 +781,24 @@ msgstr "Vestlusringe päevas"
 msgid "Turns today"
 msgstr "Vestlusringe täna"
 
-#: lib/phoenix_kit_agent.ex:107
+#: lib/phoenix_kit_agent.ex:106
 #, elixir-autogen, elixir-format
 msgid "Use the AI assistant, with the rights of one's own session"
 msgstr "Kasuta AI-assistenti oma sessiooni õigustega"
 
 #: lib/phoenix_kit_agent/web/spending_live.ex:111
-#: lib/phoenix_kit_agent/web/users_live.ex:580
+#: lib/phoenix_kit_agent/web/users_live.ex:665
 #, elixir-autogen, elixir-format
 msgid "User"
 msgstr "Kasutaja"
 
-#: lib/phoenix_kit_agent.ex:144
-#: lib/phoenix_kit_agent/web/users_live.ex:82
+#: lib/phoenix_kit_agent.ex:143
+#: lib/phoenix_kit_agent/web/users_live.ex:94
 #, elixir-autogen, elixir-format
 msgid "Users"
 msgstr "Kasutajad"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:436
+#: lib/phoenix_kit_agent/web/settings_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Vision model"
 msgstr "Pildimudel"
@@ -813,27 +813,27 @@ msgstr "Oota, kuni failid on loetud."
 msgid "What the AI assistant cost, by user"
 msgstr "Mis AI-assistent kasutajate kaupa maksis"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:556
+#: lib/phoenix_kit_agent/web/settings_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "When a user reaches a limit and their settings say to tell someone, and when the AI budget is used up."
 msgstr "Kui kasutaja jõuab limiidini ja tema sätete järgi tuleb kedagi teavitada, ning kui AI eelarve saab otsa."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:592
+#: lib/phoenix_kit_agent/web/settings_live.ex:629
 #, elixir-autogen, elixir-format
 msgid "When on, the full text of the assistant's requests and answers, with the data its tools returned, is written to the AI request journal, where everyone who holds the AI permission can read it on the AI usage page (/admin/ai/usage). When off, the journal keeps only the counts and the cost."
 msgstr "Kui sees, kirjutatakse assistendi päringute ja vastuste täistekst koos tööriistade tagastatud andmetega AI päringute logisse, kus kõik AI õigusega kasutajad saavad seda lugeda AI kasutuse lehel (/admin/ai/usage). Kui väljas, hoiab logi ainult arvud ja hinna."
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:554
+#: lib/phoenix_kit_agent/web/settings_live.ex:591
 #, elixir-autogen, elixir-format
 msgid "Who is told about limits"
 msgstr "Keda limiitidest teavitatakse"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:337
+#: lib/phoenix_kit_agent/web/settings_live.ex:374
 #, elixir-autogen, elixir-format
 msgid "Who is told about limits saved."
 msgstr "Limiitidest teavitatavad on salvestatud."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:83
+#: lib/phoenix_kit_agent/web/users_live.ex:95
 #, elixir-autogen, elixir-format
 msgid "Who uses the AI assistant, and with which limits"
 msgstr "Kes AI-assistenti kasutab ja millistel limiitidel"
@@ -848,18 +848,18 @@ msgstr "Kirjuta esmalt sõnum."
 msgid "Write a message…"
 msgstr "Kirjuta sõnum…"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:609
+#: lib/phoenix_kit_agent/web/settings_live.ex:646
 #, elixir-autogen, elixir-format
 msgid "Write request content to the AI journal"
 msgstr "Kirjuta päringu sisu AI logisse"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:643
+#: lib/phoenix_kit_agent/web/users_live.ex:738
 #, elixir-autogen, elixir-format
 msgid "Yes"
 msgstr "Jah"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:82
-#: lib/phoenix_kit_agent/web/settings_live.ex:152
+#: lib/phoenix_kit_agent/web/settings_live.ex:86
+#: lib/phoenix_kit_agent/web/settings_live.ex:156
 #, elixir-autogen, elixir-format
 msgid "You do not have access to the AI assistant settings."
 msgstr "Sul puudub juurdepääs AI-assistendi sätetele."
@@ -869,13 +869,13 @@ msgstr "Sul puudub juurdepääs AI-assistendi sätetele."
 msgid "You do not have access to the AI assistant spending."
 msgstr "Sul puudub juurdepääs AI-assistendi kulude andmetele."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:92
-#: lib/phoenix_kit_agent/web/users_live.ex:334
+#: lib/phoenix_kit_agent/web/users_live.ex:104
+#: lib/phoenix_kit_agent/web/users_live.ex:387
 #, elixir-autogen, elixir-format
 msgid "You do not have access to the AI assistant users."
 msgstr "Sul puudub juurdepääs AI-assistendi kasutajatele."
 
-#: lib/phoenix_kit_agent/limits.ex:346
+#: lib/phoenix_kit_agent/limits.ex:359
 #, elixir-autogen, elixir-format
 msgid "You have reached your daily spending limit for the AI assistant ($%{limit})."
 msgstr "Oled jõudnud AI-assistendi päevase kululimiidini ($%{limit})."
@@ -890,7 +890,7 @@ msgstr "Oled jõudnud assistendi päevase kululimiidini."
 msgid "You have reached your daily spending limit for the assistant. It resets at midnight."
 msgstr "Oled jõudnud assistendi päevase kululimiidini. See nullitakse südaööl."
 
-#: lib/phoenix_kit_agent/limits.ex:352
+#: lib/phoenix_kit_agent/limits.ex:365
 #, elixir-autogen, elixir-format
 msgid "You have reached your monthly spending limit for the AI assistant ($%{limit})."
 msgstr "Oled jõudnud AI-assistendi kuise kululimiidini ($%{limit})."
@@ -905,22 +905,22 @@ msgstr "Oled jõudnud assistendi kuise kululimiidini."
 msgid "You have reached your monthly spending limit for the assistant. It resets on the first day of next month."
 msgstr "Oled jõudnud assistendi kuise kululimiidini. See nullitakse järgmise kuu esimesel päeval."
 
-#: lib/phoenix_kit_agent/limits.ex:320
+#: lib/phoenix_kit_agent/limits.ex:333
 #, elixir-autogen, elixir-format
 msgid "You have used %{used} of your %{limit} AI assistant turns for today."
 msgstr "Oled täna kasutanud %{used} oma %{limit} AI-assistendi vestlusringist."
 
-#: lib/phoenix_kit_agent/limits.ex:327
+#: lib/phoenix_kit_agent/limits.ex:340
 #, elixir-autogen, elixir-format
 msgid "You have used 80% of your daily spending limit for the AI assistant ($%{used} of $%{limit})."
 msgstr "Oled kasutanud 80% oma AI-assistendi päevasest kululimiidist ($%{used} / $%{limit})."
 
-#: lib/phoenix_kit_agent/limits.ex:335
+#: lib/phoenix_kit_agent/limits.ex:348
 #, elixir-autogen, elixir-format
 msgid "You have used 80% of your monthly spending limit for the AI assistant ($%{used} of $%{limit})."
 msgstr "Oled kasutanud 80% oma AI-assistendi kuisest kululimiidist ($%{used} / $%{limit})."
 
-#: lib/phoenix_kit_agent/limits.ex:342
+#: lib/phoenix_kit_agent/limits.ex:355
 #, elixir-autogen, elixir-format
 msgid "You have used all your %{limit} AI assistant turns for today."
 msgstr "Oled täna kasutanud ära kõik oma %{limit} AI-assistendi vestlusringi."
@@ -975,13 +975,13 @@ msgstr "Su sessioon on lõppenud. Assistendi kasutamiseks logi uuesti sisse."
 msgid "a tool"
 msgstr "tööriist"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:617
-#: lib/phoenix_kit_agent/web/users_live.ex:623
+#: lib/phoenix_kit_agent/web/users_live.ex:712
+#: lib/phoenix_kit_agent/web/users_live.ex:718
 #, elixir-autogen, elixir-format
 msgid "day"
 msgstr "päev"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:287
+#: lib/phoenix_kit_agent/web/settings_live.ex:324
 #, elixir-autogen, elixir-format
 msgid "does not take pictures"
 msgstr "ei toeta pilte"
@@ -991,71 +991,72 @@ msgstr "ei toeta pilte"
 msgid "done"
 msgstr "valmis"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:369
+#: lib/phoenix_kit_agent/web/users_live.ex:422
 #, elixir-autogen, elixir-format
 msgid "is finer than a millionth of a dollar"
 msgstr "on täpsem kui miljondik dollarit"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:372
+#: lib/phoenix_kit_agent/web/users_live.ex:425
 #, elixir-autogen, elixir-format
 msgid "is not a valid amount"
 msgstr "ei ole kehtiv summa"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:391
+#: lib/phoenix_kit_agent/web/users_live.ex:444
 #, elixir-autogen, elixir-format
 msgid "is not a whole number"
 msgstr "ei ole täisarv"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:209
-#: lib/phoenix_kit_agent/web/settings_live.ex:229
-#: lib/phoenix_kit_agent/web/users_live.ex:404
+#: lib/phoenix_kit_agent/web/settings_live.ex:213
+#: lib/phoenix_kit_agent/web/settings_live.ex:267
+#: lib/phoenix_kit_agent/web/users_live.ex:467
+#: lib/phoenix_kit_agent/web/users_live.ex:488
 #, elixir-autogen, elixir-format
 msgid "is not available"
 msgstr "ei ole saadaval"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:518
-#: lib/phoenix_kit_agent/web/users_live.ex:527
-#: lib/phoenix_kit_agent/web/users_live.ex:535
-#: lib/phoenix_kit_agent/web/users_live.ex:544
-#: lib/phoenix_kit_agent/web/users_live.ex:552
-#: lib/phoenix_kit_agent/web/users_live.ex:609
+#: lib/phoenix_kit_agent/web/users_live.ex:603
+#: lib/phoenix_kit_agent/web/users_live.ex:612
+#: lib/phoenix_kit_agent/web/users_live.ex:620
+#: lib/phoenix_kit_agent/web/users_live.ex:629
+#: lib/phoenix_kit_agent/web/users_live.ex:637
+#: lib/phoenix_kit_agent/web/users_live.ex:704
 #, elixir-autogen, elixir-format
 msgid "module default"
 msgstr "mooduli vaikeväärtus"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:630
+#: lib/phoenix_kit_agent/web/users_live.ex:725
 #, elixir-autogen, elixir-format
 msgid "money is not counted — only the turn limit applies"
 msgstr "raha ei arvestata — kehtib ainult vestlusringide limiit"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:620
+#: lib/phoenix_kit_agent/web/users_live.ex:715
 #, elixir-autogen, elixir-format
 msgid "month"
 msgstr "kuu"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:274
-#: lib/phoenix_kit_agent/web/users_live.ex:436
+#: lib/phoenix_kit_agent/web/settings_live.ex:311
+#: lib/phoenix_kit_agent/web/users_live.ex:521
 #, elixir-autogen, elixir-format
 msgid "no tools"
 msgstr "tööriistu pole"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:612
+#: lib/phoenix_kit_agent/web/users_live.ex:707
 #, elixir-autogen, elixir-format
 msgid "not set"
 msgstr "pole määratud"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:288
+#: lib/phoenix_kit_agent/web/settings_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "pictures unknown"
 msgstr "piltide tugi teadmata"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:274
-#: lib/phoenix_kit_agent/web/users_live.ex:437
+#: lib/phoenix_kit_agent/web/settings_live.ex:311
+#: lib/phoenix_kit_agent/web/users_live.ex:522
 #, elixir-autogen, elixir-format
 msgid "tools unknown"
 msgstr "tööriistade tugi teadmata"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:623
+#: lib/phoenix_kit_agent/web/users_live.ex:718
 #, elixir-autogen, elixir-format
 msgid "turns"
 msgstr "vestlusringi"
@@ -1065,44 +1066,14 @@ msgstr "vestlusringi"
 msgid "AI assistant limits"
 msgstr "AI-assistendi limiidid"
 
-#: lib/phoenix_kit_agent.ex:183
-#, elixir-autogen, elixir-format
-msgid "Someone reached a spending or turn limit of the AI assistant, or the AI budget refused it"
-msgstr "Keegi jõudis AI-assistendi kulu- või vestlusringide limiidini või AI eelarve keeldus tema päringust"
-
-#: lib/phoenix_kit_agent/limits.ex:407
-#, elixir-autogen, elixir-format
-msgid "The AI budget of the endpoint refused the AI assistant of %{email}."
-msgstr "Lõpp-punkti AI eelarve lükkas tagasi kasutaja %{email} AI-assistendi päringu."
-
-#: lib/phoenix_kit_agent/limits.ex:415
-#, elixir-autogen, elixir-format
-msgid "The AI budget of the user refused the AI assistant of %{email}."
-msgstr "Kasutaja AI eelarve lükkas tagasi kasutaja %{email} AI-assistendi päringu."
-
-#: lib/phoenix_kit_agent/limits.ex:429
-#, elixir-autogen, elixir-format
-msgid "The AI budget refused the AI assistant of %{email}."
-msgstr "AI eelarve lükkas tagasi kasutaja %{email} AI-assistendi päringu."
-
-#: lib/phoenix_kit_agent/limits.ex:421
-#, elixir-autogen, elixir-format
-msgid "The AI call limit of the user refused the AI assistant of %{email}."
-msgstr "Kasutaja %{email} AI-assistendi päring lükati tagasi kasutaja AI-päringute limiidi tõttu."
-
-#: lib/phoenix_kit_agent/limits.ex:401
-#, elixir-autogen, elixir-format
-msgid "The overall AI budget refused the AI assistant of %{email}."
-msgstr "AI üldeelarve lükkas tagasi kasutaja %{email} AI-assistendi päringu."
-
-#: lib/phoenix_kit_agent/web/settings_live.ex:483
-#: lib/phoenix_kit_agent/web/users_live.ex:541
+#: lib/phoenix_kit_agent/web/settings_live.ex:520
+#: lib/phoenix_kit_agent/web/users_live.ex:626
 #, elixir-autogen, elixir-format
 msgctxt "unit"
 msgid "MB"
 msgstr "MB"
 
-#: lib/phoenix_kit_agent/web/settings_live.ex:504
+#: lib/phoenix_kit_agent/web/settings_live.ex:541
 #, elixir-autogen, elixir-format
 msgctxt "unit"
 msgid "s"
@@ -1303,3 +1274,80 @@ msgstr "Muudatust kinnitatakse just praegu. Proovi hetke pärast uuesti."
 #, elixir-autogen, elixir-format
 msgid "What became of this change could not be saved in the chat. Open the chat again to see it."
 msgstr "Selle muudatuse tulemust ei saanud vestlusesse salvestada. Ava vestlus uuesti, et seda näha."
+
+#: lib/phoenix_kit_agent.ex:286
+#, elixir-autogen, elixir-format
+msgid "A work assistant for the people of this site: it answers questions about the site's data and proposes changes through the site's tools."
+msgstr "Tööassistent selle saidi inimestele: vastab küsimustele saidi andmete kohta ja pakub saidi tööriistade kaudu muudatusi."
+
+#: lib/phoenix_kit_agent.ex:283
+#, elixir-autogen, elixir-format
+msgid "AI assistant chat"
+msgstr "AI-assistendi vestlus"
+
+#: lib/phoenix_kit_agent.ex:300
+#, elixir-autogen, elixir-format
+msgid "AI assistant pictures"
+msgstr "AI-assistendi pildid"
+
+#: lib/phoenix_kit_agent/web/users_live.ex:689
+#, elixir-autogen, elixir-format
+msgid "Blocked"
+msgstr "Blokeeritud"
+
+#: lib/phoenix_kit_agent.ex:303
+#, elixir-autogen, elixir-format
+msgid "Describe a picture or a scanned page that a user attached to a message to the AI assistant."
+msgstr "Kirjeldada pilti või skannitud lehte, mille kasutaja lisas AI-assistendile saadetud sõnumile."
+
+#: lib/phoenix_kit_agent/web/users_live.ex:750
+#, elixir-autogen, elixir-format
+msgid "Lift the block"
+msgstr "Tühista blokeering"
+
+#: lib/phoenix_kit_agent/web/users_live.ex:221
+#, elixir-autogen, elixir-format
+msgid "Nobody but an Owner lifts their own block."
+msgstr "Oma blokeeringut saab tühistada ainult omanik."
+
+#: lib/phoenix_kit_agent/web/users_live.ex:224
+#, elixir-autogen, elixir-format
+msgid "Only an Owner can lift an Owner's block."
+msgstr "Omaniku blokeeringut saab tühistada ainult omanik."
+
+#: lib/phoenix_kit_agent.ex:182
+#, elixir-autogen, elixir-format
+msgid "Someone reached a spending or turn limit of the AI assistant"
+msgstr "Keegi jõudis AI-assistendi kulu- või vestlusringide limiidini"
+
+#: lib/phoenix_kit_agent/web/users_live.ex:218
+#, elixir-autogen, elixir-format
+msgid "The block is lifted."
+msgstr "Blokeering on tühistatud."
+
+#: lib/phoenix_kit_agent/web/users_live.ex:230
+#, elixir-autogen, elixir-format
+msgid "This user is not blocked now."
+msgstr "See kasutaja ei ole praegu blokeeritud."
+
+#: lib/phoenix_kit_agent/web/settings_live.ex:263
+#, elixir-autogen, elixir-format
+msgid "cannot be used yet: nobody knows whether its model takes pictures. Mark what it can do on its AI endpoint first"
+msgstr "ei saa veel kasutada: keegi ei tea, kas selle mudel toetab pilte. Märgi esmalt selle AI lõpp-punktis, mida see oskab"
+
+#: lib/phoenix_kit_agent/web/settings_live.ex:254
+#: lib/phoenix_kit_agent/web/users_live.ex:483
+#, elixir-autogen, elixir-format
+msgid "cannot be used yet: nobody knows whether its model takes tools. Mark what it can do on its AI endpoint first"
+msgstr "ei saa veel kasutada: keegi ei tea, kas selle mudel toetab tööriistu. Märgi esmalt selle AI lõpp-punktis, mida see oskab"
+
+#: lib/phoenix_kit_agent/web/settings_live.ex:259
+#, elixir-autogen, elixir-format
+msgid "cannot be used: its model does not take pictures"
+msgstr "ei saa kasutada: selle mudel ei toeta pilte"
+
+#: lib/phoenix_kit_agent/web/settings_live.ex:250
+#: lib/phoenix_kit_agent/web/users_live.ex:479
+#, elixir-autogen, elixir-format
+msgid "cannot be used: its model does not take tools, which the assistant needs"
+msgstr "ei saa kasutada: selle mudel ei toeta tööriistu, mida assistent vajab"

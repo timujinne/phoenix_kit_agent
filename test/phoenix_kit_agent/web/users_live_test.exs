@@ -24,20 +24,27 @@ defmodule PhoenixKitAgent.Web.UsersLiveTest do
     Application.put_env(:phoenix_kit_ai, :req_options, plug: {Req.Test, @stub}, retry: false)
     on_exit(fn -> Application.delete_env(:phoenix_kit_ai, :req_options) end)
 
-    # OpenRouter's listing: one model with tools, one without.
-    Req.Test.stub(@stub, fn conn ->
-      Req.Test.json(conn, %{
-        "data" => [
-          %{"id" => "a/with-tools", "supported_parameters" => ["tools"]},
-          %{"id" => "a/no-tools", "supported_parameters" => ["temperature"]}
-        ]
-      })
-    end)
+    # What the models can do comes from the AI module's capabilities, never
+    # from a request of the page.
+    Req.Test.stub(@stub, fn _conn -> flunk("the page asked a provider") end)
+    PhoenixKitAI.Guard.reset_caches()
+    on_exit(&PhoenixKitAI.Guard.reset_caches/0)
 
     :ok
   end
 
   defp manager, do: user_with(["agent", "agent.manage"], "manager")
+
+  # An endpoint whose model's tools an admin declared.
+  defp declared(attrs, tools) do
+    model = Map.fetch!(attrs, :model)
+
+    endpoint_fixture(
+      Map.put(attrs, :provider_settings, %{
+        "capabilities" => %{"model" => model, "tools" => tools}
+      })
+    )
+  end
 
   defp activity do
     Repo.all(
@@ -145,8 +152,8 @@ defmodule PhoenixKitAgent.Web.UsersLiveTest do
     setup %{conn: conn} do
       admin = manager()
       member = user_with(["agent"], "member")
-      with_tools = endpoint_fixture(%{name: "Fast", model: "a/with-tools"})
-      no_tools = endpoint_fixture(%{name: "Plain", model: "a/no-tools"})
+      with_tools = declared(%{name: "Fast", model: "a/with-tools"}, "yes")
+      no_tools = declared(%{name: "Plain", model: "a/no-tools"}, "no")
       other = endpoint_fixture(%{name: "Other", provider: "deepseek", model: "deepseek-chat"})
 
       %{
@@ -368,6 +375,43 @@ defmodule PhoenixKitAgent.Web.UsersLiveTest do
       assert row.updated_by_uuid == ctx.admin.uuid
       assert row.notify_user_uuids == []
       assert Repo.get(UserSettings, stranger.uuid) == nil
+    end
+
+    test "a new model the assistant's AI task cannot use is refused, with why", ctx do
+      view = open(ctx.conn, ctx.member)
+
+      view
+      |> form("#agent-user-form", user_settings: %{endpoint_uuid: ctx.no_tools.uuid})
+      |> render_submit()
+
+      assert has_element?(view, "#agent-user-form p.text-error", "does not take tools")
+      assert Repo.get(UserSettings, ctx.member.uuid) == nil
+
+      view
+      |> form("#agent-user-form", user_settings: %{endpoint_uuid: ctx.other.uuid})
+      |> render_submit()
+
+      assert has_element?(
+               view,
+               "#agent-user-form p.text-error",
+               "nobody knows whether its model takes tools"
+             )
+
+      assert Repo.get(UserSettings, ctx.member.uuid) == nil
+    end
+
+    test "the user's model kept as it is is not checked again", ctx do
+      Repo.insert!(%UserSettings{user_uuid: ctx.member.uuid, endpoint_uuid: ctx.other.uuid})
+      view = open(ctx.conn, ctx.member)
+
+      view |> form("#agent-user-form", user_settings: %{daily_turn_limit: "3"}) |> render_submit()
+
+      assert has_element?(view, "#flash-info")
+
+      assert %UserSettings{endpoint_uuid: endpoint_uuid, daily_turn_limit: 3} =
+               Repo.get!(UserSettings, ctx.member.uuid)
+
+      assert endpoint_uuid == ctx.other.uuid
     end
 
     test "an endpoint that was not offered is refused", ctx do
@@ -636,6 +680,112 @@ defmodule PhoenixKitAgent.Web.UsersLiveTest do
       view |> form("#agent-user-form", user_settings: %{daily_turn_limit: "1"}) |> render_submit()
 
       assert Repo.get(UserSettings, member.uuid) == nil
+    end
+  end
+
+  describe "a user blocked by the AI guard" do
+    setup %{conn: conn} do
+      {:ok, _} = PhoenixKitAI.enable_system()
+      owner = owner_fixture()
+      admin = user_with(["agent", "agent.manage"], "manager")
+      member = user_with(["agent"], "member")
+      %{conn: conn, owner: owner, admin: admin, member: member}
+    end
+
+    defp block!(by, user) do
+      {:ok, block} =
+        PhoenixKitAI.Guard.block(scope_of(by), "agent.chat", user.uuid, "Private chats", nil)
+
+      block
+    end
+
+    defp ai_manager(tag) do
+      user_with(["agent", "agent.manage", "ai", "ai.manage"], tag)
+    end
+
+    test "is marked; the reason only for a viewer with ai.manage", ctx do
+      block!(ctx.owner, ctx.member)
+
+      {:ok, view, _html} = live(log_in(ctx.conn, ctx.admin), @path)
+      assert has_element?(view, "#agent-user-#{ctx.member.uuid}-blocked")
+      refute has_element?(view, "#agent-user-#{ctx.member.uuid}-block-reason")
+      refute render(view) =~ "Private chats"
+
+      {:ok, view, _html} = live(log_in(ctx.conn, ai_manager("ai-manager")), @path)
+      assert has_element?(view, "#agent-user-#{ctx.member.uuid}-block-reason", "Private chats")
+
+      refute has_element?(view, "#agent-user-#{ctx.admin.uuid}-blocked")
+    end
+
+    test "is lifted by a holder of agent.manage", ctx do
+      block!(ctx.owner, ctx.member)
+      {:ok, view, _html} = live(log_in(ctx.conn, ctx.admin), @path)
+
+      view |> element("#agent-user-lift-#{ctx.member.uuid}") |> render_click()
+
+      assert has_element?(view, "#flash-info")
+      refute has_element?(view, "#agent-user-#{ctx.member.uuid}-blocked")
+      refute PhoenixKitAI.GuardBlocks.blocked?("agent.chat", ctx.member.uuid)
+
+      assert [%PhoenixKitAI.GuardBlock{lifted_by_uuid: lifted_by}] =
+               Repo.all(PhoenixKitAI.GuardBlock)
+
+      assert lifted_by == ctx.admin.uuid
+    end
+
+    test "one's own block: no button, and the event is refused", ctx do
+      block!(ctx.owner, ctx.admin)
+      {:ok, view, _html} = live(log_in(ctx.conn, ctx.admin), @path)
+
+      assert has_element?(view, "#agent-user-#{ctx.admin.uuid}-blocked")
+      refute has_element?(view, "#agent-user-lift-#{ctx.admin.uuid}")
+
+      render_hook(view, "lift_block", %{"user" => ctx.admin.uuid})
+
+      assert has_element?(view, "#flash-error")
+      assert PhoenixKitAI.GuardBlocks.blocked?("agent.chat", ctx.admin.uuid)
+    end
+
+    test "an Owner's block: no button for an Admin, and the event is refused", ctx do
+      block!(ctx.owner, ctx.owner)
+      {:ok, view, _html} = live(log_in(ctx.conn, ctx.admin), @path)
+
+      refute has_element?(view, "#agent-user-lift-#{ctx.owner.uuid}")
+      render_hook(view, "lift_block", %{"user" => ctx.owner.uuid})
+
+      assert has_element?(view, "#flash-error")
+      assert PhoenixKitAI.GuardBlocks.blocked?("agent.chat", ctx.owner.uuid)
+    end
+
+    test "nothing is lifted once agent.manage is taken away while the page is open", ctx do
+      # ai.manage alone would let the guard lift it: the page itself refuses.
+      viewer = ai_manager("losing")
+      block!(ctx.owner, ctx.member)
+      {:ok, view, _html} = live(log_in(ctx.conn, viewer), @path)
+
+      [role] =
+        viewer
+        |> Roles.get_user_roles()
+        |> Enum.reject(&(&1 in ["Owner", "Admin", "User"]))
+        |> Enum.map(&Roles.get_role_by_name/1)
+
+      :ok = Permissions.revoke_permission(role.uuid, "agent.manage")
+
+      view |> element("#agent-user-lift-#{ctx.member.uuid}") |> render_click()
+
+      assert has_element?(view, "#flash-error")
+      assert PhoenixKitAI.GuardBlocks.blocked?("agent.chat", ctx.member.uuid)
+    end
+
+    test "a crafted event without a user, or for one not blocked, changes nothing", ctx do
+      {:ok, view, _html} = live(log_in(ctx.conn, ctx.admin), @path)
+
+      render_hook(view, "lift_block", %{})
+      render_hook(view, "lift_block", %{"user" => "nonsense"})
+      render_hook(view, "lift_block", %{"user" => ctx.member.uuid})
+
+      assert has_element?(view, "#agent-users")
+      assert Repo.all(PhoenixKitAI.GuardBlock) == []
     end
   end
 
