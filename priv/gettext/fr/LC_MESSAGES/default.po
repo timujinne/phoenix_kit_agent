@@ -26,14 +26,14 @@ msgstr "%{email} a atteint la limite de dépenses mensuelle de l'assistant IA ($
 msgid "%{email} has used all %{limit} AI assistant turns for today."
 msgstr "%{email} a épuisé aujourd'hui ses %{limit} échanges avec l'assistant IA."
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:165
+#: lib/phoenix_kit_agent/web/dock/components.ex:277
 #, elixir-autogen, elixir-format
 msgid "1 found"
 msgid_plural "%{count} found"
 msgstr[0] "1 trouvé"
 msgstr[1] "%{count} trouvés"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:44
+#: lib/phoenix_kit_agent/web/dock/texts.ex:45
 #, elixir-autogen, elixir-format
 msgid "A file is not ready or not in this chat. Remove it and try again."
 msgstr "Un fichier n'est pas prêt ou n'appartient pas à cette conversation. Retirez-le et réessayez."
@@ -43,7 +43,7 @@ msgstr "Un fichier n'est pas prêt ou n'appartient pas à cette conversation. Re
 msgid "A model could not be saved: it is no longer available. Choose again."
 msgstr "Un modèle n'a pas pu être enregistré : il n'est plus disponible. Choisissez à nouveau."
 
-#: lib/phoenix_kit_agent/web/dock.ex:359
+#: lib/phoenix_kit_agent/web/dock.ex:389
 #, elixir-autogen, elixir-format
 msgid "A title cannot be empty or longer than 200 characters."
 msgstr "Un titre ne peut pas être vide ni dépasser 200 caractères."
@@ -63,10 +63,10 @@ msgstr "Un utilisateur"
 msgid "AI Agent"
 msgstr "Agent IA"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:82
-#: lib/phoenix_kit_agent/web/dock/panel.ex:100
-#: lib/phoenix_kit_agent/web/dock/panel.ex:213
-#: lib/phoenix_kit_agent/web/dock/panel.ex:214
+#: lib/phoenix_kit_agent/web/dock/panel.ex:88
+#: lib/phoenix_kit_agent/web/dock/panel.ex:106
+#: lib/phoenix_kit_agent/web/dock/panel.ex:222
+#: lib/phoenix_kit_agent/web/dock/panel.ex:223
 #, elixir-autogen, elixir-format
 msgid "AI assistant"
 msgstr "Assistant IA"
@@ -101,13 +101,13 @@ msgstr "Autorisé"
 msgid "Apply to every user without limits of their own. Money is counted from the AI request journal, in US dollars, for endpoints that report a cost."
 msgstr "S'appliquent à chaque utilisateur sans limites propres. L'argent est compté d'après le journal des requêtes IA, en dollars US, pour les endpoints qui indiquent un coût."
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:290
-#: lib/phoenix_kit_agent/web/dock/panel.ex:291
+#: lib/phoenix_kit_agent/web/dock/panel.ex:299
+#: lib/phoenix_kit_agent/web/dock/panel.ex:300
 #, elixir-autogen, elixir-format
 msgid "Archive"
 msgstr "Archiver"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:168
+#: lib/phoenix_kit_agent/web/dock/panel.ex:177
 #, elixir-autogen, elixir-format
 msgid "Ask about anything you can see in the system."
 msgstr "Posez une question sur tout ce que vous voyez dans le système."
@@ -117,8 +117,8 @@ msgstr "Posez une question sur tout ce que vous voyez dans le système."
 msgid "Assistant"
 msgstr "Assistant"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:369
-#: lib/phoenix_kit_agent/web/dock/panel.ex:370
+#: lib/phoenix_kit_agent/web/dock/panel.ex:378
+#: lib/phoenix_kit_agent/web/dock/panel.ex:379
 #, elixir-autogen, elixir-format
 msgid "Attach a file"
 msgstr "Joindre un fichier"
@@ -129,18 +129,18 @@ msgstr "Joindre un fichier"
 msgid "Attachments per message"
 msgstr "Pièces jointes par message"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:515
+#: lib/phoenix_kit_agent/web/dock/panel.ex:524
 #, elixir-autogen, elixir-format
 msgid "Calling a tool: %{names}…"
 msgstr "Appel d'un outil : %{names}…"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:517
+#: lib/phoenix_kit_agent/web/dock/panel.ex:526
 #, elixir-autogen, elixir-format
 msgid "Calling a tool…"
 msgstr "Appel d'un outil…"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:255
-#: lib/phoenix_kit_agent/web/dock/panel.ex:342
+#: lib/phoenix_kit_agent/web/dock/panel.ex:264
+#: lib/phoenix_kit_agent/web/dock/panel.ex:351
 #: lib/phoenix_kit_agent/web/users_live.ex:565
 #, elixir-autogen, elixir-format
 msgid "Cancel"
@@ -156,9 +156,9 @@ msgstr "Vérification de ce que les modèles acceptent…"
 msgid "Checking which models take tools…"
 msgstr "Vérification des modèles qui acceptent les outils…"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:117
-#: lib/phoenix_kit_agent/web/dock/panel.ex:118
-#: lib/phoenix_kit_agent/web/dock/panel.ex:155
+#: lib/phoenix_kit_agent/web/dock/panel.ex:123
+#: lib/phoenix_kit_agent/web/dock/panel.ex:124
+#: lib/phoenix_kit_agent/web/dock/panel.ex:161
 #, elixir-autogen, elixir-format
 msgid "Close"
 msgstr "Fermer"
@@ -168,7 +168,7 @@ msgstr "Fermer"
 msgid "Configure"
 msgstr "Configurer"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:22
+#: lib/phoenix_kit_agent/web/dock/texts.ex:23
 #, elixir-autogen, elixir-format
 msgid "Confirm your email address to use the assistant."
 msgstr "Confirmez votre adresse e-mail pour utiliser l'assistant."
@@ -188,7 +188,7 @@ msgstr "Modèle par défaut"
 msgid "Defaults of the AI assistant"
 msgstr "Valeurs par défaut de l'assistant IA"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:163
+#: lib/phoenix_kit_agent/web/dock/panel.ex:169
 #, elixir-autogen, elixir-format
 msgid "Earlier messages"
 msgstr "Messages précédents"
@@ -208,12 +208,12 @@ msgstr "Placé en tête de chaque requête de chaque utilisateur, avant la parti
 msgid "History sent to the model, characters"
 msgstr "Historique envoyé au modèle, en caractères"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:132
+#: lib/phoenix_kit_agent/web/dock/panel.ex:138
 #, elixir-autogen, elixir-format
 msgid "How the assistant should answer you. It follows the site's own rules first."
 msgstr "Comment l'assistant doit vous répondre. Les règles propres au site passent en premier."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:140
+#: lib/phoenix_kit_agent/web/dock/texts.ex:146
 #, elixir-autogen, elixir-format
 msgid "It could not be read."
 msgstr "Il n'a pas pu être lu."
@@ -234,7 +234,7 @@ msgstr "Limites"
 msgid "Manage the AI assistant"
 msgstr "Gérer l'assistant IA"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:362
+#: lib/phoenix_kit_agent/web/dock/panel.ex:371
 #, elixir-autogen, elixir-format
 msgid "Message"
 msgstr "Message"
@@ -260,13 +260,13 @@ msgstr "Valeur par défaut du module (%{name})"
 msgid "Module default (none set)"
 msgstr "Valeur par défaut du module (aucune définie)"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:301
+#: lib/phoenix_kit_agent/web/dock/panel.ex:310
 #, elixir-autogen, elixir-format
 msgid "More"
 msgstr "Plus"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:230
-#: lib/phoenix_kit_agent/web/dock/panel.ex:510
+#: lib/phoenix_kit_agent/web/dock/panel.ex:239
+#: lib/phoenix_kit_agent/web/dock/panel.ex:519
 #, elixir-autogen, elixir-format
 msgid "New chat"
 msgstr "Nouvelle conversation"
@@ -276,27 +276,27 @@ msgstr "Nouvelle conversation"
 msgid "No"
 msgstr "Non"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:187
+#: lib/phoenix_kit_agent/web/dock/panel.ex:196
 #, elixir-autogen, elixir-format
 msgid "No answer has come. Open the chat again to see where it stands."
 msgstr "Aucune réponse n'est arrivée. Rouvrez la conversation pour voir où elle en est."
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:234
+#: lib/phoenix_kit_agent/web/dock/panel.ex:243
 #, elixir-autogen, elixir-format
 msgid "No chats yet."
 msgstr "Aucune conversation pour l'instant."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:39
+#: lib/phoenix_kit_agent/web/dock/texts.ex:40
 #, elixir-autogen, elixir-format
 msgid "No model is chosen for the assistant yet. An administrator chooses one in Settings → AI Agent, or one for you in AI Agent → Users."
 msgstr "Aucun modèle n'est encore choisi pour l'assistant. Un administrateur en choisit un dans Paramètres → Agent IA, ou un pour vous dans Agent IA → Utilisateurs."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:117
+#: lib/phoenix_kit_agent/web/dock/texts.ex:123
 #, elixir-autogen, elixir-format
 msgid "No model that sees images is set up to read it."
 msgstr "Aucun modèle capable de voir les images n'est configuré pour le lire."
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:174
+#: lib/phoenix_kit_agent/web/dock/components.ex:286
 #, elixir-autogen, elixir-format
 msgid "No result."
 msgstr "Aucun résultat."
@@ -317,12 +317,12 @@ msgstr "Personne n'a utilisé l'assistant ce mois-ci."
 msgid "None"
 msgstr "Aucun"
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:172
+#: lib/phoenix_kit_agent/web/dock/components.ex:284
 #, elixir-autogen, elixir-format
 msgid "Not allowed: the tool was not run."
 msgstr "Non autorisé : l'outil n'a pas été exécuté."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:64
+#: lib/phoenix_kit_agent/web/dock/texts.ex:68
 #, elixir-autogen, elixir-format
 msgid "Nothing is running in this chat."
 msgstr "Rien n'est en cours dans cette conversation."
@@ -381,13 +381,13 @@ msgstr "Seul un propriétaire peut modifier l'assistant d'un propriétaire."
 msgid "Only an Owner can change this setting."
 msgstr "Seul un propriétaire peut modifier ce réglage."
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:107
-#: lib/phoenix_kit_agent/web/dock/panel.ex:108
+#: lib/phoenix_kit_agent/web/dock/panel.ex:113
+#: lib/phoenix_kit_agent/web/dock/panel.ex:114
 #, elixir-autogen, elixir-format
 msgid "Personal instructions"
 msgstr "Instructions personnelles"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:95
+#: lib/phoenix_kit_agent/web/dock/texts.ex:101
 #, elixir-autogen, elixir-format
 msgid "Pictures cannot be read: no model that sees images is set up."
 msgstr "Les images ne peuvent pas être lues : aucun modèle capable de voir les images n'est configuré."
@@ -397,19 +397,19 @@ msgstr "Les images ne peuvent pas être lues : aucun modèle capable de voir les
 msgid "Prompt for this user"
 msgstr "Prompt pour cet utilisateur"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:135
+#: lib/phoenix_kit_agent/web/dock/texts.ex:141
 #, elixir-autogen, elixir-format
 msgid "Reading it took too long."
 msgstr "Sa lecture a pris trop de temps."
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:155
-#: lib/phoenix_kit_agent/web/dock/components.ex:156
+#: lib/phoenix_kit_agent/web/dock/components.ex:267
+#: lib/phoenix_kit_agent/web/dock/components.ex:268
 #, elixir-autogen, elixir-format
 msgid "Remove the file"
 msgstr "Retirer le fichier"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:279
-#: lib/phoenix_kit_agent/web/dock/panel.ex:280
+#: lib/phoenix_kit_agent/web/dock/panel.ex:288
+#: lib/phoenix_kit_agent/web/dock/panel.ex:289
 #, elixir-autogen, elixir-format
 msgid "Rename"
 msgstr "Renommer"
@@ -419,8 +419,8 @@ msgstr "Renommer"
 msgid "Request content in the AI journal"
 msgstr "Contenu des requêtes dans le journal IA"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:143
-#: lib/phoenix_kit_agent/web/dock/panel.ex:253
+#: lib/phoenix_kit_agent/web/dock/panel.ex:149
+#: lib/phoenix_kit_agent/web/dock/panel.ex:262
 #: lib/phoenix_kit_agent/web/settings_live.ex:447
 #: lib/phoenix_kit_agent/web/settings_live.ex:520
 #: lib/phoenix_kit_agent/web/settings_live.ex:544
@@ -431,7 +431,7 @@ msgstr "Contenu des requêtes dans le journal IA"
 msgid "Save"
 msgstr "Enregistrer"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:387
+#: lib/phoenix_kit_agent/web/dock/panel.ex:396
 #, elixir-autogen, elixir-format
 msgid "Send"
 msgstr "Envoyer"
@@ -456,7 +456,7 @@ msgstr "Paramètres enregistrés."
 msgid "Someone else changed these settings after the form was opened. Nothing was saved: open the form again."
 msgstr "Quelqu'un d'autre a modifié ces paramètres après l'ouverture du formulaire. Rien n'a été enregistré : rouvrez le formulaire."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:106
+#: lib/phoenix_kit_agent/web/dock/texts.ex:112
 #, elixir-autogen, elixir-format
 msgid "Something went wrong. Try again in a moment."
 msgstr "Une erreur s'est produite. Réessayez dans un instant."
@@ -479,12 +479,12 @@ msgstr "Dépenses par jour"
 msgid "Spending per month"
 msgstr "Dépenses par mois"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:384
+#: lib/phoenix_kit_agent/web/dock/panel.ex:393
 #, elixir-autogen, elixir-format
 msgid "Stop"
 msgstr "Arrêter"
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:512
+#: lib/phoenix_kit_agent/web/dock/panel.ex:521
 #, elixir-autogen, elixir-format
 msgid "Stopping…"
 msgstr "Arrêt en cours…"
@@ -500,12 +500,12 @@ msgstr "Désactivé"
 msgid "Tell the watchers when this user reaches a limit"
 msgstr "Prévenir les observateurs quand cet utilisateur atteint une limite"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:132
+#: lib/phoenix_kit_agent/web/dock/texts.ex:138
 #, elixir-autogen, elixir-format
 msgid "The AI budget is used up, so it was not read."
 msgstr "Le budget IA est épuisé, il n'a donc pas été lu."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:186
+#: lib/phoenix_kit_agent/web/dock/texts.ex:192
 #, elixir-autogen, elixir-format
 msgid "The AI budget is used up."
 msgstr "Le budget IA est épuisé."
@@ -515,53 +515,53 @@ msgstr "Le budget IA est épuisé."
 msgid "The AI endpoints of the AI module. A user without a model of their own uses the default one; without it the assistant does not answer. The vision model describes pictures for a model that does not take them."
 msgstr "Les endpoints IA du module IA. Un utilisateur sans modèle propre utilise celui par défaut ; sans lui, l'assistant ne répond pas. Le modèle de vision décrit les images pour un modèle qui ne les accepte pas."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:120
+#: lib/phoenix_kit_agent/web/dock/texts.ex:126
 #, elixir-autogen, elixir-format
 msgid "The AI module is switched off, so it was not read."
 msgstr "Le module IA est désactivé, il n'a donc pas été lu."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:35
-#: lib/phoenix_kit_agent/web/dock/texts.ex:183
+#: lib/phoenix_kit_agent/web/dock/texts.ex:36
+#: lib/phoenix_kit_agent/web/dock/texts.ex:189
 #, elixir-autogen, elixir-format
 msgid "The AI module is switched off."
 msgstr "Le module IA est désactivé."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:74
+#: lib/phoenix_kit_agent/web/dock/texts.ex:78
 #, elixir-autogen, elixir-format
 msgid "The answer has not stopped yet. Press Stop again, or wait: if it is no longer running, the chat will be free again in a few minutes."
 msgstr "La réponse ne s'est pas encore arrêtée. Appuyez à nouveau sur Arrêter, ou patientez : si elle ne tourne plus, la conversation sera de nouveau libre dans quelques minutes."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:154
+#: lib/phoenix_kit_agent/web/dock/texts.ex:160
 #, elixir-autogen, elixir-format
 msgid "The answer took longer than allowed and was stopped. Try again, or ask for less at once."
 msgstr "La réponse a pris plus de temps que prévu et a été arrêtée. Réessayez, ou demandez moins de choses à la fois."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:150
+#: lib/phoenix_kit_agent/web/dock/texts.ex:156
 #, elixir-autogen, elixir-format
 msgid "The answer was interrupted. Try again."
 msgstr "La réponse a été interrompue. Réessayez."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:53
+#: lib/phoenix_kit_agent/web/dock/texts.ex:54
 #, elixir-autogen, elixir-format
 msgid "The assistant is answering in another chat. Wait for it to finish."
 msgstr "L'assistant répond dans une autre conversation. Attendez qu'il ait terminé."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:182
+#: lib/phoenix_kit_agent/web/dock/texts.ex:188
 #, elixir-autogen, elixir-format
 msgid "The assistant is no longer available to you."
 msgstr "L'assistant n'est plus disponible pour vous."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:16
+#: lib/phoenix_kit_agent/web/dock/texts.ex:17
 #, elixir-autogen, elixir-format
 msgid "The assistant is not available in a borrowed session."
 msgstr "L'assistant n'est pas disponible dans une session empruntée."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:50
+#: lib/phoenix_kit_agent/web/dock/texts.ex:51
 #, elixir-autogen, elixir-format
 msgid "The assistant is still answering in this chat. Wait for it or press Stop."
 msgstr "L'assistant répond encore dans cette conversation. Attendez ou appuyez sur Arrêter."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:161
+#: lib/phoenix_kit_agent/web/dock/texts.ex:167
 #, elixir-autogen, elixir-format
 msgid "The assistant used all its tool rounds for this turn."
 msgstr "L'assistant a utilisé tous ses tours d'outils pour cet échange."
@@ -586,73 +586,73 @@ msgstr "Le modèle par défaut n'indique pas le coût d'un appel : l'argent n'es
 msgid "The defaults could not be saved. Nothing was changed."
 msgstr "Les valeurs par défaut n'ont pas pu être enregistrées. Rien n'a été modifié."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:101
+#: lib/phoenix_kit_agent/web/dock/texts.ex:107
 #, elixir-autogen, elixir-format
 msgid "The file could not be kept. Try again later."
 msgstr "Le fichier n'a pas pu être conservé. Réessayez plus tard."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:81
+#: lib/phoenix_kit_agent/web/dock/texts.ex:87
 #, elixir-autogen, elixir-format
 msgid "The file could not be read, or it is empty."
 msgstr "Le fichier n'a pas pu être lu, ou il est vide."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:110
+#: lib/phoenix_kit_agent/web/dock/texts.ex:116
 #, elixir-autogen, elixir-format
 msgid "The file could not be read."
 msgstr "Le fichier n'a pas pu être lu."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:201
+#: lib/phoenix_kit_agent/web/dock/texts.ex:270
 #, elixir-autogen, elixir-format
 msgid "The file could not be uploaded."
 msgstr "Le fichier n'a pas pu être téléversé."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:111
+#: lib/phoenix_kit_agent/web/dock/texts.ex:117
 #, elixir-autogen, elixir-format
 msgid "The file is too large to read."
 msgstr "Le fichier est trop volumineux pour être lu."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:83
-#: lib/phoenix_kit_agent/web/dock/texts.ex:198
+#: lib/phoenix_kit_agent/web/dock/texts.ex:89
+#: lib/phoenix_kit_agent/web/dock/texts.ex:267
 #, elixir-autogen, elixir-format
 msgid "The file is too large."
 msgstr "Le fichier est trop volumineux."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:103
+#: lib/phoenix_kit_agent/web/dock/texts.ex:109
 #, elixir-autogen, elixir-format
 msgid "The file was sent already."
 msgstr "Le fichier a déjà été envoyé."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:29
+#: lib/phoenix_kit_agent/web/dock/texts.ex:30
 #, elixir-autogen, elixir-format
 msgid "The list could not be read. Open it again."
 msgstr "La liste n'a pas pu être lue. Rouvrez-la."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:33
+#: lib/phoenix_kit_agent/web/dock/texts.ex:34
 #, elixir-autogen, elixir-format
 msgid "The message is too long. Shorten it or send it as a file."
 msgstr "Le message est trop long. Raccourcissez-le ou envoyez-le sous forme de fichier."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:134
+#: lib/phoenix_kit_agent/web/dock/texts.ex:140
 #, elixir-autogen, elixir-format
 msgid "The model could not read it."
 msgstr "Le modèle n'a pas pu le lire."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:190
+#: lib/phoenix_kit_agent/web/dock/texts.ex:196
 #, elixir-autogen, elixir-format
 msgid "The model does not take pictures now, so they were not sent. Remove them and attach them again to have them described, or choose a model that sees."
 msgstr "Le modèle n'accepte pas les images pour le moment, elles n'ont donc pas été envoyées. Retirez-les et joignez-les à nouveau pour qu'elles soient décrites, ou choisissez un modèle capable de voir."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:158
+#: lib/phoenix_kit_agent/web/dock/texts.ex:164
 #, elixir-autogen, elixir-format
 msgid "The model gave no answer. Try again."
 msgstr "Le modèle n'a donné aucune réponse. Réessayez."
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:66
+#: lib/phoenix_kit_agent/web/dock/components.ex:79
 #, elixir-autogen, elixir-format
 msgid "The result was cut to fit."
 msgstr "Le résultat a été tronqué pour tenir."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:138
+#: lib/phoenix_kit_agent/web/dock/texts.ex:144
 #, elixir-autogen, elixir-format
 msgid "The server was too busy to read it. Add it again."
 msgstr "Le serveur était trop occupé pour le lire. Ajoutez-le à nouveau."
@@ -662,47 +662,47 @@ msgstr "Le serveur était trop occupé pour le lire. Ajoutez-le à nouveau."
 msgid "The setting could not be saved. Nothing was changed."
 msgstr "Le réglage n'a pas pu être enregistré. Rien n'a été modifié."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:92
+#: lib/phoenix_kit_agent/web/dock/texts.ex:98
 #, elixir-autogen, elixir-format
 msgid "The text is not in UTF-8. Save the file as UTF-8 and add it again."
 msgstr "Le texte n'est pas en UTF-8. Enregistrez le fichier en UTF-8 et ajoutez-le à nouveau."
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:171
+#: lib/phoenix_kit_agent/web/dock/components.ex:283
 #, elixir-autogen, elixir-format
 msgid "The tool answered."
 msgstr "L'outil a répondu."
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:173
+#: lib/phoenix_kit_agent/web/dock/components.ex:285
 #, elixir-autogen, elixir-format
 msgid "The tool failed."
 msgstr "L'outil a échoué."
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:518
+#: lib/phoenix_kit_agent/web/dock/panel.ex:527
 #, elixir-autogen, elixir-format
 msgid "Thinking…"
 msgstr "Réflexion…"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:68
+#: lib/phoenix_kit_agent/web/dock/texts.ex:72
 #, elixir-autogen, elixir-format
 msgid "This answer is no longer running here. The chat will be free again in a few minutes."
 msgstr "Cette réponse ne s'exécute plus ici. La conversation sera de nouveau libre dans quelques minutes."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:185
+#: lib/phoenix_kit_agent/web/dock/texts.ex:191
 #, elixir-autogen, elixir-format
 msgid "This chat is gone."
 msgstr "Cette conversation a disparu."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:28
+#: lib/phoenix_kit_agent/web/dock/texts.ex:29
 #, elixir-autogen, elixir-format
 msgid "This chat is not there any more."
 msgstr "Cette conversation n'existe plus."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:114
+#: lib/phoenix_kit_agent/web/dock/texts.ex:120
 #, elixir-autogen, elixir-format
 msgid "This kind of file cannot be read on this server."
 msgstr "Ce type de fichier ne peut pas être lu sur ce serveur."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:87
+#: lib/phoenix_kit_agent/web/dock/texts.ex:93
 #, elixir-autogen, elixir-format
 msgid "This kind of file is not supported. Send a picture, a PDF, an xlsx or csv sheet, or a txt or md text."
 msgstr "Ce type de fichier n'est pas pris en charge. Envoyez une image, un PDF, une feuille xlsx ou csv, ou un texte txt ou md."
@@ -727,7 +727,7 @@ msgstr "Ce mois-ci"
 msgid "This user does not use the assistant."
 msgstr "Cet utilisateur n'utilise pas l'assistant."
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:250
+#: lib/phoenix_kit_agent/web/dock/panel.ex:259
 #, elixir-autogen, elixir-format
 msgid "Title"
 msgstr "Titre"
@@ -739,22 +739,23 @@ msgstr "Titre"
 msgid "Today"
 msgstr "Aujourd'hui"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:98
+#: lib/phoenix_kit_agent/web/dock/texts.ex:104
 #, elixir-autogen, elixir-format
 msgid "Too many files are waiting. Send or remove some of them first."
 msgstr "Trop de fichiers sont en attente. Envoyez-en ou retirez-en d'abord quelques-uns."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:199
+#: lib/phoenix_kit_agent/web/dock/texts.ex:268
 #, elixir-autogen, elixir-format
 msgid "Too many files at once."
 msgstr "Trop de fichiers à la fois."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:47
+#: lib/phoenix_kit_agent/web/dock/texts.ex:48
 #, elixir-autogen, elixir-format
 msgid "Too many files for one message. Remove some of them."
 msgstr "Trop de fichiers pour un seul message. Retirez-en quelques-uns."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:184
+#: lib/phoenix_kit_agent/web/dock/texts.ex:84
+#: lib/phoenix_kit_agent/web/dock/texts.ex:190
 #, elixir-autogen, elixir-format
 msgid "Too many requests at once; try again in a minute."
 msgstr "Trop de requêtes à la fois ; réessayez dans une minute."
@@ -802,7 +803,7 @@ msgstr "Utilisateurs"
 msgid "Vision model"
 msgstr "Modèle de vision"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:78
+#: lib/phoenix_kit_agent/web/dock/texts.ex:82
 #, elixir-autogen, elixir-format
 msgid "Wait until the files are read."
 msgstr "Attendez que les fichiers soient lus."
@@ -837,12 +838,12 @@ msgstr "La liste des personnes prévenues des limites est enregistrée."
 msgid "Who uses the AI assistant, and with which limits"
 msgstr "Qui utilise l'assistant IA, et avec quelles limites"
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:30
+#: lib/phoenix_kit_agent/web/dock/texts.ex:31
 #, elixir-autogen, elixir-format
 msgid "Write a message first."
 msgstr "Écrivez d'abord un message."
 
-#: lib/phoenix_kit_agent/web/dock/panel.ex:361
+#: lib/phoenix_kit_agent/web/dock/panel.ex:370
 #, elixir-autogen, elixir-format
 msgid "Write a message…"
 msgstr "Écrivez un message…"
@@ -879,12 +880,12 @@ msgstr "Vous n'avez pas accès aux utilisateurs de l'assistant IA."
 msgid "You have reached your daily spending limit for the AI assistant ($%{limit})."
 msgstr "Vous avez atteint votre limite de dépenses quotidienne pour l'assistant IA ($%{limit})."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:56
+#: lib/phoenix_kit_agent/web/dock/texts.ex:60
 #, elixir-autogen, elixir-format
 msgid "You have reached your daily spending limit for the assistant."
 msgstr "Vous avez atteint votre limite de dépenses quotidienne pour l'assistant."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:165
+#: lib/phoenix_kit_agent/web/dock/texts.ex:171
 #, elixir-autogen, elixir-format
 msgid "You have reached your daily spending limit for the assistant. It resets at midnight."
 msgstr "Vous avez atteint votre limite de dépenses quotidienne pour l'assistant. Elle est remise à zéro à minuit."
@@ -894,12 +895,12 @@ msgstr "Vous avez atteint votre limite de dépenses quotidienne pour l'assistant
 msgid "You have reached your monthly spending limit for the AI assistant ($%{limit})."
 msgstr "Vous avez atteint votre limite de dépenses mensuelle pour l'assistant IA ($%{limit})."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:59
+#: lib/phoenix_kit_agent/web/dock/texts.ex:63
 #, elixir-autogen, elixir-format
 msgid "You have reached your monthly spending limit for the assistant."
 msgstr "Vous avez atteint votre limite de dépenses mensuelle pour l'assistant."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:171
+#: lib/phoenix_kit_agent/web/dock/texts.ex:177
 #, elixir-autogen, elixir-format
 msgid "You have reached your monthly spending limit for the assistant. It resets on the first day of next month."
 msgstr "Vous avez atteint votre limite de dépenses mensuelle pour l'assistant. Elle est remise à zéro le premier jour du mois prochain."
@@ -924,52 +925,52 @@ msgstr "Vous avez utilisé 80 % de votre limite de dépenses mensuelle pour l'as
 msgid "You have used all your %{limit} AI assistant turns for today."
 msgstr "Vous avez épuisé aujourd'hui vos %{limit} échanges avec l'assistant IA."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:62
+#: lib/phoenix_kit_agent/web/dock/texts.ex:66
 #, elixir-autogen, elixir-format
 msgid "You have used all your assistant turns for today."
 msgstr "Vous avez épuisé aujourd'hui tous vos échanges avec l'assistant."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:176
+#: lib/phoenix_kit_agent/web/dock/texts.ex:182
 #, elixir-autogen, elixir-format
 msgid "You have used all your assistant turns for today. They reset at midnight."
 msgstr "Vous avez épuisé aujourd'hui tous vos échanges avec l'assistant. Ils sont remis à zéro à minuit."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:126
+#: lib/phoenix_kit_agent/web/dock/texts.ex:132
 #, elixir-autogen, elixir-format
 msgid "You may not use the assistant now, so it was not read."
 msgstr "Vous ne pouvez pas utiliser l'assistant pour le moment, il n'a donc pas été lu."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:27
+#: lib/phoenix_kit_agent/web/dock/texts.ex:28
 #, elixir-autogen, elixir-format
 msgid "You may not use the assistant now."
 msgstr "Vous ne pouvez pas utiliser l'assistant pour le moment."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:25
+#: lib/phoenix_kit_agent/web/dock/texts.ex:26
 #, elixir-autogen, elixir-format
 msgid "Your account still needs a referral code to use the assistant."
 msgstr "Votre compte a encore besoin d'un code de parrainage pour utiliser l'assistant."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:129
+#: lib/phoenix_kit_agent/web/dock/texts.ex:135
 #, elixir-autogen, elixir-format
 msgid "Your assistant limit is reached, so it was not read."
 msgstr "Votre limite d'assistant est atteinte, il n'a donc pas été lu."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:123
+#: lib/phoenix_kit_agent/web/dock/texts.ex:129
 #, elixir-autogen, elixir-format
 msgid "Your session ended before it was read. Sign in and add it again."
 msgstr "Votre session s'est terminée avant la lecture. Connectez-vous et ajoutez-le à nouveau."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:180
+#: lib/phoenix_kit_agent/web/dock/texts.ex:186
 #, elixir-autogen, elixir-format
 msgid "Your session has ended, so the assistant stopped."
 msgstr "Votre session est terminée, l'assistant s'est donc arrêté."
 
-#: lib/phoenix_kit_agent/web/dock/texts.ex:19
+#: lib/phoenix_kit_agent/web/dock/texts.ex:20
 #, elixir-autogen, elixir-format
 msgid "Your session has ended. Sign in again to use the assistant."
 msgstr "Votre session est terminée. Reconnectez-vous pour utiliser l'assistant."
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:61
+#: lib/phoenix_kit_agent/web/dock/components.ex:74
 #, elixir-autogen, elixir-format
 msgid "a tool"
 msgstr "un outil"
@@ -985,7 +986,7 @@ msgstr "jour"
 msgid "does not take pictures"
 msgstr "n'accepte pas les images"
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:167
+#: lib/phoenix_kit_agent/web/dock/components.ex:279
 #, elixir-autogen, elixir-format
 msgid "done"
 msgstr "terminé"
@@ -1107,28 +1108,198 @@ msgctxt "unit"
 msgid "s"
 msgstr "s"
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:120
+#: lib/phoenix_kit_agent/web/dock/components.ex:232
 #, elixir-autogen, elixir-format
 msgid "%{count} day ago"
 msgid_plural "%{count} days ago"
 msgstr[0] "il y a %{count} jour"
 msgstr[1] "il y a %{count} jours"
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:118
+#: lib/phoenix_kit_agent/web/dock/components.ex:230
 #, elixir-autogen, elixir-format
 msgid "%{count} hour ago"
 msgid_plural "%{count} hours ago"
 msgstr[0] "il y a %{count} heure"
 msgstr[1] "il y a %{count} heures"
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:115
+#: lib/phoenix_kit_agent/web/dock/components.ex:227
 #, elixir-autogen, elixir-format
 msgid "%{count} minute ago"
 msgid_plural "%{count} minutes ago"
 msgstr[0] "il y a %{count} minute"
 msgstr[1] "il y a %{count} minutes"
 
-#: lib/phoenix_kit_agent/web/dock/components.ex:112
+#: lib/phoenix_kit_agent/web/dock/components.ex:224
 #, elixir-autogen, elixir-format
 msgid "just now"
 msgstr "à l'instant"
+
+#: lib/phoenix_kit_agent/turns/history.ex:183
+#, elixir-autogen, elixir-format
+msgid "[confirmation] cancelled: %{action}"
+msgstr "[confirmation] annulé : %{action}"
+
+#: lib/phoenix_kit_agent/turns/history.ex:180
+#, elixir-autogen, elixir-format
+msgid "[confirmation] done: %{action}"
+msgstr "[confirmation] effectué : %{action}"
+
+#: lib/phoenix_kit_agent/turns/history.ex:186
+#, elixir-autogen, elixir-format
+msgid "[confirmation] expired, nothing was done: %{action}"
+msgstr "[confirmation] expirée, rien n'a été fait : %{action}"
+
+#: lib/phoenix_kit_agent/turns/history.ex:195
+#, elixir-autogen, elixir-format
+msgid "[confirmation] failed: %{action}"
+msgstr "[confirmation] échec : %{action}"
+
+#: lib/phoenix_kit_agent/turns/history.ex:190
+#, elixir-autogen, elixir-format
+msgid "[confirmation] the data changed, a new confirmation waits: %{action}"
+msgstr "[confirmation] les données ont changé, une nouvelle confirmation attend : %{action}"
+
+#: lib/phoenix_kit_agent/web/dock/components.ex:192
+#, elixir-autogen, elixir-format
+msgid "Ask again"
+msgstr "Redemander"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:215
+#, elixir-autogen, elixir-format
+msgid "Cancelled:"
+msgstr "Annulé :"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:214
+#, elixir-autogen, elixir-format
+msgid "Done:"
+msgstr "Effectué :"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:218
+#, elixir-autogen, elixir-format
+msgid "Failed:"
+msgstr "Échec :"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:216
+#, elixir-autogen, elixir-format
+msgid "Ran out:"
+msgstr "Expiré :"
+
+#: lib/phoenix_kit_agent/web/dock/components.ex:181
+#, elixir-autogen, elixir-format
+msgid "Run"
+msgstr "Exécuter"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:227
+#, elixir-autogen, elixir-format
+msgid "The assistant is answering. Try again when it has finished."
+msgstr "L'assistant est en train de répondre. Réessayez quand il aura terminé."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:250
+#, elixir-autogen, elixir-format
+msgid "The assistant may not make changes in this part of the site now."
+msgstr "L'assistant ne peut pas modifier cette partie du site pour le moment."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:204
+#, elixir-autogen, elixir-format
+msgid "The assistant proposes a change"
+msgstr "L'assistant propose une modification"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:261
+#, elixir-autogen, elixir-format
+msgid "The change cannot be made now. Try again later, or cancel it."
+msgstr "La modification est impossible pour le moment. Réessayez plus tard ou annulez-la."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:258
+#, elixir-autogen, elixir-format
+msgid "The change does not fit what the tool takes any more."
+msgstr "La modification ne correspond plus à ce que l'outil accepte."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:209
+#, elixir-autogen, elixir-format
+msgid "The change failed"
+msgstr "La modification a échoué"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:206
+#, elixir-autogen, elixir-format
+msgid "The change was cancelled"
+msgstr "La modification a été annulée"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:205
+#, elixir-autogen, elixir-format
+msgid "The change was made"
+msgstr "La modification a été effectuée"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:207
+#, elixir-autogen, elixir-format
+msgid "The confirmation ran out; nothing was changed"
+msgstr "La confirmation a expiré ; rien n'a été modifié"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:208
+#, elixir-autogen, elixir-format
+msgid "The data changed — check it again below"
+msgstr "Les données ont changé — vérifiez à nouveau ci-dessous"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:217
+#, elixir-autogen, elixir-format
+msgid "The data changed:"
+msgstr "Les données ont changé :"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:241
+#, elixir-autogen, elixir-format
+msgid "This change can be asked for again only once its confirmation ran out."
+msgstr "Cette modification ne peut être redemandée qu'une fois sa confirmation expirée."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:210
+#, elixir-autogen, elixir-format
+msgid "This change can no longer be confirmed here"
+msgstr "Cette modification ne peut plus être confirmée ici"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:245
+#, elixir-autogen, elixir-format
+msgid "This change cannot be confirmed: the assistant's call is not in the chat any more."
+msgstr "Cette modification ne peut pas être confirmée : l'appel de l'assistant n'est plus dans la conversation."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:238
+#, elixir-autogen, elixir-format
+msgid "This change no longer waits for you."
+msgstr "Cette modification n'attend plus votre confirmation."
+
+#: lib/phoenix_kit_agent/web/dock/components.ex:151
+#, elixir-autogen, elixir-format
+msgid "Waits for you until %{time}."
+msgstr "Vous attend jusqu'à %{time}."
+
+#: lib/phoenix_kit_agent/web/dock/components.ex:147
+#, elixir-autogen, elixir-format
+msgid "What the assistant sent"
+msgstr "Ce que l'assistant a envoyé"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:252
+#, elixir-autogen, elixir-format
+msgid "You may not make this change now."
+msgstr "Vous ne pouvez pas faire cette modification pour le moment."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:57
+#, elixir-autogen, elixir-format
+msgid "A change is being confirmed right now. Send your message again in a moment."
+msgstr "Une modification est en cours de confirmation. Renvoyez votre message dans un instant."
+
+#: lib/phoenix_kit_agent/web/dock/components.ex:169
+#, elixir-autogen, elixir-format
+msgid "Cancel the change"
+msgstr "Annuler la modification"
+
+#: lib/phoenix_kit_agent/turns/history.ex:177
+#, elixir-autogen, elixir-format
+msgid "[confirmation] waiting: %{action}"
+msgstr "[confirmation] en attente : %{action}"
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:230
+#, elixir-autogen, elixir-format
+msgid "A change is being confirmed right now. Try again in a moment."
+msgstr "Une modification est en cours de confirmation. Réessayez dans un instant."
+
+#: lib/phoenix_kit_agent/web/dock/texts.ex:234
+#, elixir-autogen, elixir-format
+msgid "What became of this change could not be saved in the chat. Open the chat again to see it."
+msgstr "Le résultat de cette modification n'a pas pu être enregistré dans la conversation. Rouvrez la conversation pour le voir."
