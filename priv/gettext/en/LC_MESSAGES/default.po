@@ -86,12 +86,12 @@ msgstr "AI assistant models saved."
 msgid "AI request journal setting saved."
 msgstr "AI request journal setting saved."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:686
+#: lib/phoenix_kit_agent/web/users_live.ex:688
 #, elixir-autogen, elixir-format
 msgid "Active"
 msgstr "Active"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:562
+#: lib/phoenix_kit_agent/web/users_live.ex:564
 #, elixir-autogen, elixir-format
 msgid "Allowed"
 msgstr "Allowed"
@@ -112,7 +112,7 @@ msgstr "Archive"
 msgid "Ask about anything you can see in the system."
 msgstr "Ask about anything you can see in the system."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:560
+#: lib/phoenix_kit_agent/web/users_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Assistant"
 msgstr "Assistant"
@@ -124,7 +124,7 @@ msgid "Attach a file"
 msgstr "Attach a file"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:524
-#: lib/phoenix_kit_agent/web/users_live.ex:634
+#: lib/phoenix_kit_agent/web/users_live.ex:636
 #, elixir-autogen, elixir-format
 msgid "Attachments per message"
 msgstr "Attachments per message"
@@ -141,7 +141,7 @@ msgstr "Calling a tool…"
 
 #: lib/phoenix_kit_agent/web/dock/panel.ex:264
 #: lib/phoenix_kit_agent/web/dock/panel.ex:351
-#: lib/phoenix_kit_agent/web/users_live.ex:650
+#: lib/phoenix_kit_agent/web/users_live.ex:652
 #, elixir-autogen, elixir-format
 msgid "Cancel"
 msgstr "Cancel"
@@ -151,7 +151,7 @@ msgstr "Cancel"
 msgid "Checking what the models take…"
 msgstr "Checking what the models take…"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:575
+#: lib/phoenix_kit_agent/web/users_live.ex:577
 #, elixir-autogen, elixir-format
 msgid "Checking which models take tools…"
 msgstr "Checking which models take tools…"
@@ -163,7 +163,7 @@ msgstr "Checking which models take tools…"
 msgid "Close"
 msgstr "Close"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:760
+#: lib/phoenix_kit_agent/web/users_live.ex:762
 #, elixir-autogen, elixir-format
 msgid "Configure"
 msgstr "Configure"
@@ -219,12 +219,12 @@ msgid "It could not be read."
 msgstr "It could not be read."
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:519
-#: lib/phoenix_kit_agent/web/users_live.ex:625
+#: lib/phoenix_kit_agent/web/users_live.ex:627
 #, elixir-autogen, elixir-format
 msgid "Largest attachment"
 msgstr "Largest attachment"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:667
+#: lib/phoenix_kit_agent/web/users_live.ex:669
 #, elixir-autogen, elixir-format
 msgid "Limits"
 msgstr "Limits"
@@ -239,8 +239,8 @@ msgstr "Manage the AI assistant"
 msgid "Message"
 msgstr "Message"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:569
-#: lib/phoenix_kit_agent/web/users_live.ex:666
+#: lib/phoenix_kit_agent/web/users_live.ex:571
+#: lib/phoenix_kit_agent/web/users_live.ex:668
 #, elixir-autogen, elixir-format
 msgid "Model"
 msgstr "Model"
@@ -250,12 +250,12 @@ msgstr "Model"
 msgid "Models"
 msgstr "Models"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:530
+#: lib/phoenix_kit_agent/web/users_live.ex:532
 #, elixir-autogen, elixir-format
 msgid "Module default (%{name})"
 msgstr "Module default (%{name})"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:531
+#: lib/phoenix_kit_agent/web/users_live.ex:533
 #, elixir-autogen, elixir-format
 msgid "Module default (none set)"
 msgstr "Module default (none set)"
@@ -271,7 +271,7 @@ msgstr "More"
 msgid "New chat"
 msgstr "New chat"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:738
+#: lib/phoenix_kit_agent/web/users_live.ex:740
 #, elixir-autogen, elixir-format
 msgid "No"
 msgstr "No"
@@ -335,7 +335,7 @@ msgstr "Nothing was saved. Choose again."
 #: lib/phoenix_kit_agent/web/settings_live.ex:226
 #: lib/phoenix_kit_agent/web/settings_live.ex:348
 #: lib/phoenix_kit_agent/web/settings_live.ex:400
-#: lib/phoenix_kit_agent/web/users_live.ex:383
+#: lib/phoenix_kit_agent/web/users_live.ex:387
 #, elixir-autogen, elixir-format
 msgid "Nothing was saved: check the highlighted fields."
 msgstr "Nothing was saved: check the highlighted fields."
@@ -345,7 +345,7 @@ msgstr "Nothing was saved: check the highlighted fields."
 msgid "Nothing was saved: someone chosen is not on the list."
 msgstr "Nothing was saved: someone chosen is not on the list."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:670
+#: lib/phoenix_kit_agent/web/users_live.ex:672
 #, elixir-autogen, elixir-format
 msgid "Notify"
 msgstr "Notify"
@@ -370,7 +370,7 @@ msgstr "One tool result, characters"
 msgid "One turn"
 msgstr "One turn"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:390
+#: lib/phoenix_kit_agent/web/users_live.ex:394
 #, elixir-autogen, elixir-format
 msgid "Only an Owner can change an Owner's assistant."
 msgstr "Only an Owner can change an Owner's assistant."
@@ -392,7 +392,7 @@ msgstr "Personal instructions"
 msgid "Pictures cannot be read: no model that sees images is set up."
 msgstr "Pictures cannot be read: no model that sees images is set up."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:583
+#: lib/phoenix_kit_agent/web/users_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Prompt for this user"
 msgstr "Prompt for this user"
@@ -426,7 +426,7 @@ msgstr "Request content in the AI journal"
 #: lib/phoenix_kit_agent/web/settings_live.ex:581
 #: lib/phoenix_kit_agent/web/settings_live.ex:618
 #: lib/phoenix_kit_agent/web/settings_live.ex:649
-#: lib/phoenix_kit_agent/web/users_live.ex:653
+#: lib/phoenix_kit_agent/web/users_live.ex:655
 #, elixir-autogen, elixir-format
 msgid "Save"
 msgstr "Save"
@@ -441,7 +441,7 @@ msgstr "Send"
 msgid "Settings"
 msgstr "Settings"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:553
+#: lib/phoenix_kit_agent/web/users_live.ex:555
 #, elixir-autogen, elixir-format
 msgid "Settings of %{user}"
 msgstr "Settings of %{user}"
@@ -451,7 +451,7 @@ msgstr "Settings of %{user}"
 msgid "Settings saved."
 msgstr "Settings saved."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:368
+#: lib/phoenix_kit_agent/web/users_live.ex:372
 #, elixir-autogen, elixir-format
 msgid "Someone else changed these settings after the form was opened. Nothing was saved: open the form again."
 msgstr "Someone else changed these settings after the form was opened. Nothing was saved: open the form again."
@@ -468,13 +468,13 @@ msgid "Spending"
 msgstr "Spending"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:508
-#: lib/phoenix_kit_agent/web/users_live.ex:599
+#: lib/phoenix_kit_agent/web/users_live.ex:601
 #, elixir-autogen, elixir-format
 msgid "Spending per day"
 msgstr "Spending per day"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:513
-#: lib/phoenix_kit_agent/web/users_live.ex:608
+#: lib/phoenix_kit_agent/web/users_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Spending per month"
 msgstr "Spending per month"
@@ -489,13 +489,13 @@ msgstr "Stop"
 msgid "Stopping…"
 msgstr "Stopping…"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:562
-#: lib/phoenix_kit_agent/web/users_live.ex:686
+#: lib/phoenix_kit_agent/web/users_live.ex:564
+#: lib/phoenix_kit_agent/web/users_live.ex:688
 #, elixir-autogen, elixir-format
 msgid "Switched off"
 msgstr "Switched off"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:645
+#: lib/phoenix_kit_agent/web/users_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "Tell the watchers when this user reaches a limit"
 msgstr "Tell the watchers when this user reaches a limit"
@@ -707,14 +707,14 @@ msgstr "This kind of file cannot be read on this server."
 msgid "This kind of file is not supported. Send a picture, a PDF, an xlsx or csv sheet, or a txt or md text."
 msgstr "This kind of file is not supported. Send a picture, a PDF, an xlsx or csv sheet, or a txt or md text."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:590
+#: lib/phoenix_kit_agent/web/users_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "This model does not report what a call costs: money is not counted, only the turn limit applies."
 msgstr "This model does not report what a call costs: money is not counted, only the turn limit applies."
 
 #: lib/phoenix_kit_agent/web/spending_live.ex:97
 #: lib/phoenix_kit_agent/web/spending_live.ex:113
-#: lib/phoenix_kit_agent/web/users_live.ex:669
+#: lib/phoenix_kit_agent/web/users_live.ex:671
 #, elixir-autogen, elixir-format
 msgid "This month"
 msgstr "This month"
@@ -722,7 +722,7 @@ msgstr "This month"
 #: lib/phoenix_kit_agent/web/users_live.ex:118
 #: lib/phoenix_kit_agent/web/users_live.ex:245
 #: lib/phoenix_kit_agent/web/users_live.ex:336
-#: lib/phoenix_kit_agent/web/users_live.ex:376
+#: lib/phoenix_kit_agent/web/users_live.ex:380
 #, elixir-autogen, elixir-format
 msgid "This user does not use the assistant."
 msgstr "This user does not use the assistant."
@@ -734,7 +734,7 @@ msgstr "Title"
 
 #: lib/phoenix_kit_agent/web/spending_live.ex:87
 #: lib/phoenix_kit_agent/web/spending_live.ex:112
-#: lib/phoenix_kit_agent/web/users_live.ex:668
+#: lib/phoenix_kit_agent/web/users_live.ex:670
 #, elixir-autogen, elixir-format
 msgid "Today"
 msgstr "Today"
@@ -771,7 +771,7 @@ msgid "Turn deadline"
 msgstr "Turn deadline"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:516
-#: lib/phoenix_kit_agent/web/users_live.ex:617
+#: lib/phoenix_kit_agent/web/users_live.ex:619
 #, elixir-autogen, elixir-format
 msgid "Turns per day"
 msgstr "Turns per day"
@@ -787,7 +787,7 @@ msgid "Use the AI assistant, with the rights of one's own session"
 msgstr "Use the AI assistant, with the rights of one's own session"
 
 #: lib/phoenix_kit_agent/web/spending_live.ex:111
-#: lib/phoenix_kit_agent/web/users_live.ex:665
+#: lib/phoenix_kit_agent/web/users_live.ex:667
 #, elixir-autogen, elixir-format
 msgid "User"
 msgstr "User"
@@ -853,7 +853,7 @@ msgstr "Write a message…"
 msgid "Write request content to the AI journal"
 msgstr "Write request content to the AI journal"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:738
+#: lib/phoenix_kit_agent/web/users_live.ex:740
 #, elixir-autogen, elixir-format
 msgid "Yes"
 msgstr "Yes"
@@ -870,7 +870,7 @@ msgid "You do not have access to the AI assistant spending."
 msgstr "You do not have access to the AI assistant spending."
 
 #: lib/phoenix_kit_agent/web/users_live.ex:104
-#: lib/phoenix_kit_agent/web/users_live.ex:387
+#: lib/phoenix_kit_agent/web/users_live.ex:391
 #, elixir-autogen, elixir-format
 msgid "You do not have access to the AI assistant users."
 msgstr "You do not have access to the AI assistant users."
@@ -975,8 +975,8 @@ msgstr "Your session has ended. Sign in again to use the assistant."
 msgid "a tool"
 msgstr "a tool"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:712
-#: lib/phoenix_kit_agent/web/users_live.ex:718
+#: lib/phoenix_kit_agent/web/users_live.ex:714
+#: lib/phoenix_kit_agent/web/users_live.ex:720
 #, elixir-autogen, elixir-format
 msgid "day"
 msgstr "day"
@@ -991,56 +991,56 @@ msgstr "does not take pictures"
 msgid "done"
 msgstr "done"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:422
+#: lib/phoenix_kit_agent/web/users_live.ex:426
 #, elixir-autogen, elixir-format
 msgid "is finer than a millionth of a dollar"
 msgstr "is finer than a millionth of a dollar"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:425
+#: lib/phoenix_kit_agent/web/users_live.ex:429
 #, elixir-autogen, elixir-format
 msgid "is not a valid amount"
 msgstr "is not a valid amount"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:444
+#: lib/phoenix_kit_agent/web/users_live.ex:448
 #, elixir-autogen, elixir-format
 msgid "is not a whole number"
 msgstr "is not a whole number"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:213
 #: lib/phoenix_kit_agent/web/settings_live.ex:267
-#: lib/phoenix_kit_agent/web/users_live.ex:467
-#: lib/phoenix_kit_agent/web/users_live.ex:488
+#: lib/phoenix_kit_agent/web/users_live.ex:471
+#: lib/phoenix_kit_agent/web/users_live.ex:493
 #, elixir-autogen, elixir-format
 msgid "is not available"
 msgstr "is not available"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:603
-#: lib/phoenix_kit_agent/web/users_live.ex:612
-#: lib/phoenix_kit_agent/web/users_live.ex:620
-#: lib/phoenix_kit_agent/web/users_live.ex:629
-#: lib/phoenix_kit_agent/web/users_live.ex:637
-#: lib/phoenix_kit_agent/web/users_live.ex:704
+#: lib/phoenix_kit_agent/web/users_live.ex:605
+#: lib/phoenix_kit_agent/web/users_live.ex:614
+#: lib/phoenix_kit_agent/web/users_live.ex:622
+#: lib/phoenix_kit_agent/web/users_live.ex:631
+#: lib/phoenix_kit_agent/web/users_live.ex:639
+#: lib/phoenix_kit_agent/web/users_live.ex:706
 #, elixir-autogen, elixir-format
 msgid "module default"
 msgstr "module default"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:725
+#: lib/phoenix_kit_agent/web/users_live.ex:727
 #, elixir-autogen, elixir-format
 msgid "money is not counted — only the turn limit applies"
 msgstr "money is not counted — only the turn limit applies"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:715
+#: lib/phoenix_kit_agent/web/users_live.ex:717
 #, elixir-autogen, elixir-format
 msgid "month"
 msgstr "month"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:311
-#: lib/phoenix_kit_agent/web/users_live.ex:521
+#: lib/phoenix_kit_agent/web/users_live.ex:523
 #, elixir-autogen, elixir-format
 msgid "no tools"
 msgstr "no tools"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:707
+#: lib/phoenix_kit_agent/web/users_live.ex:709
 #, elixir-autogen, elixir-format
 msgid "not set"
 msgstr "not set"
@@ -1051,12 +1051,12 @@ msgid "pictures unknown"
 msgstr "pictures unknown"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:311
-#: lib/phoenix_kit_agent/web/users_live.ex:522
+#: lib/phoenix_kit_agent/web/users_live.ex:524
 #, elixir-autogen, elixir-format
 msgid "tools unknown"
 msgstr "tools unknown"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:718
+#: lib/phoenix_kit_agent/web/users_live.ex:720
 #, elixir-autogen, elixir-format
 msgid "turns"
 msgstr "turns"
@@ -1067,7 +1067,7 @@ msgid "AI assistant limits"
 msgstr "AI assistant limits"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:520
-#: lib/phoenix_kit_agent/web/users_live.ex:626
+#: lib/phoenix_kit_agent/web/users_live.ex:628
 #, elixir-autogen, elixir-format
 msgctxt "unit"
 msgid "MB"
@@ -1290,7 +1290,7 @@ msgstr "AI assistant chat"
 msgid "AI assistant pictures"
 msgstr "AI assistant pictures"
 
-#: lib/phoenix_kit_agent/web/users_live.ex:689
+#: lib/phoenix_kit_agent/web/users_live.ex:691
 #, elixir-autogen, elixir-format
 msgid "Blocked"
 msgstr "Blocked"
@@ -1300,7 +1300,7 @@ msgstr "Blocked"
 msgid "Describe a picture or a scanned page that a user attached to a message to the AI assistant."
 msgstr "Describe a picture or a scanned page that a user attached to a message to the AI assistant."
 
-#: lib/phoenix_kit_agent/web/users_live.ex:750
+#: lib/phoenix_kit_agent/web/users_live.ex:752
 #, elixir-autogen, elixir-format
 msgid "Lift the block"
 msgstr "Lift the block"
@@ -1336,7 +1336,7 @@ msgid "cannot be used yet: nobody knows whether its model takes pictures. Mark w
 msgstr "cannot be used yet: nobody knows whether its model takes pictures. Mark what it can do on its AI endpoint first"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:254
-#: lib/phoenix_kit_agent/web/users_live.ex:483
+#: lib/phoenix_kit_agent/web/users_live.ex:489
 #, elixir-autogen, elixir-format
 msgid "cannot be used yet: nobody knows whether its model takes tools. Mark what it can do on its AI endpoint first"
 msgstr "cannot be used yet: nobody knows whether its model takes tools. Mark what it can do on its AI endpoint first"
@@ -1347,7 +1347,7 @@ msgid "cannot be used: its model does not take pictures"
 msgstr "cannot be used: its model does not take pictures"
 
 #: lib/phoenix_kit_agent/web/settings_live.ex:250
-#: lib/phoenix_kit_agent/web/users_live.ex:479
+#: lib/phoenix_kit_agent/web/users_live.ex:485
 #, elixir-autogen, elixir-format
 msgid "cannot be used: its model does not take tools, which the assistant needs"
 msgstr "cannot be used: its model does not take tools, which the assistant needs"
